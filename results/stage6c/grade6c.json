@@ -1,0 +1,96 @@
+{
+ "headline": "EXCEEDS_FINITE_STATE",
+ "n_completed": 5,
+ "stopped": null,
+ "grades": [
+  "EXCEEDS_FINITE_STATE",
+  "EXCEEDS_FINITE_STATE",
+  "EXCEEDS_FINITE_STATE",
+  "EXCEEDS_FINITE_STATE",
+  "EXCEEDS_FINITE_STATE"
+ ],
+ "pooled_surrogate_fire_rate": 0.0,
+ "median_k": 2.0,
+ "draws": [
+  {
+   "draw": 0,
+   "phones": 1002404,
+   "speakers": 132,
+   "real_fire": true,
+   "real_gap": 25.942012854349286,
+   "surrogate_gap_p95": -0.10457134649489024,
+   "surrogate_gap_median": -4.3324395963217555,
+   "surrogate_fire_rate": 0.0,
+   "n_surrogates": 24,
+   "median_k": 2.0,
+   "grade": "EXCEEDS_FINITE_STATE",
+   "repro": true
+  },
+  {
+   "draw": 1,
+   "phones": 1003868,
+   "speakers": 135,
+   "real_fire": true,
+   "real_gap": 17.499565572817517,
+   "surrogate_gap_p95": 3.342513320377253,
+   "surrogate_gap_median": -4.010376633584542,
+   "surrogate_fire_rate": 0.0,
+   "n_surrogates": 24,
+   "median_k": 2.0,
+   "grade": "EXCEEDS_FINITE_STATE",
+   "repro": true
+  },
+  {
+   "draw": 2,
+   "phones": 1003243,
+   "speakers": 130,
+   "real_fire": true,
+   "real_gap": 26.270106174668513,
+   "surrogate_gap_p95": -0.9357852927505749,
+   "surrogate_gap_median": -4.676673651080733,
+   "surrogate_fire_rate": 0.0,
+   "n_surrogates": 24,
+   "median_k": 2.0,
+   "grade": "EXCEEDS_FINITE_STATE",
+   "repro": true
+  },
+  {
+   "draw": 3,
+   "phones": 1001275,
+   "speakers": 129,
+   "real_fire": false,
+   "real_gap": 11.511413089803511,
+   "surrogate_gap_p95": -0.49004152528890427,
+   "surrogate_gap_median": -4.496744256967169,
+   "surrogate_fire_rate": 0.0,
+   "n_surrogates": 24,
+   "median_k": 2.0,
+   "grade": "EXCEEDS_FINITE_STATE",
+   "repro": true
+  },
+  {
+   "draw": 4,
+   "phones": 1001132,
+   "speakers": 129,
+   "real_fire": true,
+   "real_gap": 28.789533383523917,
+   "surrogate_gap_p95": -0.7309074283847118,
+   "surrogate_gap_median": -4.04928629630686,
+   "surrogate_fire_rate": 0.0,
+   "n_surrogates": 24,
+   "median_k": 2.0,
+   "grade": "EXCEEDS_FINITE_STATE",
+   "repro": true
+  }
+ ],
+ "peak_rss_mb": 732.21484375,
+ "forecast_outcomes": {
+  "Q1": true,
+  "Q2": false,
+  "Q3": false,
+  "Q4": true,
+  "Q5": false,
+  "Q6": true
+ },
+ "brier": 0.1325
+}

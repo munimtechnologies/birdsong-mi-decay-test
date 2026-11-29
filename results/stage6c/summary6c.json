@@ -1,0 +1,29 @@
+{
+ "stage": "6C",
+ "amendment": "AMENDMENT-6C-STAGE6C-SPEECH-FINITE.md",
+ "derived_from": ["results/stage6c/stage6c.json", "results/stage6c/grade6c.json", "results/stage4/grade4.json"],
+ "note": "Derived summary for READING-STAGE6C.md; every value is re-derived from the raw files by test_reading_stage6c.py. Made with AI agents working in MV2's name (MV2, Munim, Inc.). CC BY 4.0.",
+ "headline": "EXCEEDS_FINITE_STATE",
+ "size_phones": 1000000,
+ "draws": [
+  {"draw": 0, "phones": 1002404, "speakers": 132, "real_fire": true, "real_gap": 25.942012854349286, "surrogate_gap_p95": -0.10457134649489024, "surrogate_gap_median": -4.3324395963217555, "surrogate_fires": 0, "n_surrogates": 24, "p_upper": 0.04, "grade": "EXCEEDS_FINITE_STATE"},
+  {"draw": 1, "phones": 1003868, "speakers": 135, "real_fire": true, "real_gap": 17.499565572817517, "surrogate_gap_p95": 3.342513320377253, "surrogate_gap_median": -4.010376633584542, "surrogate_fires": 0, "n_surrogates": 24, "p_upper": 0.04, "grade": "EXCEEDS_FINITE_STATE"},
+  {"draw": 2, "phones": 1003243, "speakers": 130, "real_fire": true, "real_gap": 26.270106174668513, "surrogate_gap_p95": -0.9357852927505749, "surrogate_gap_median": -4.676673651080733, "surrogate_fires": 0, "n_surrogates": 24, "p_upper": 0.04, "grade": "EXCEEDS_FINITE_STATE"},
+  {"draw": 3, "phones": 1001275, "speakers": 129, "real_fire": false, "real_gap": 11.511413089803511, "surrogate_gap_p95": -0.49004152528890427, "surrogate_gap_median": -4.496744256967169, "surrogate_fires": 0, "n_surrogates": 24, "p_upper": 0.04, "grade": "EXCEEDS_FINITE_STATE"},
+  {"draw": 4, "phones": 1001132, "speakers": 129, "real_fire": true, "real_gap": 28.789533383523917, "surrogate_gap_p95": -0.7309074283847118, "surrogate_gap_median": -4.04928629630686, "surrogate_fires": 0, "n_surrogates": 24, "p_upper": 0.04, "grade": "EXCEEDS_FINITE_STATE"}
+ ],
+ "pooled_surrogate_fires": 0,
+ "pooled_surrogates": 120,
+ "max_surrogate_gap": 4.336607919196496,
+ "min_real_gap": 11.511413089803511,
+ "speaker_fits": 655,
+ "k_counts": {"1": 6, "2": 503, "3": 145, "4": 1},
+ "median_k": 2.0,
+ "brier": 0.1325,
+ "finch_stage4": {"grade": "FINITE_STATE_SUFFICES", "real_gap": 138.8392835071553, "surrogate_gap_p95": 156.1674994754051, "surrogate_fire_rate": 1.0, "n_surrogates": 100},
+ "chart_fire_pct": [
+  {"label": "English speech", "value": 80, "highlight": true},
+  {"label": "English k-gram copy", "value": 0, "highlight": false},
+  {"label": "Finch k-gram copy", "value": 100, "highlight": false}
+ ]
+}
