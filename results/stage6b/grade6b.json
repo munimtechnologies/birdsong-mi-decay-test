@@ -1,0 +1,31 @@
+{
+ "headline": "FIRES_ABOVE_BIRD_SIZE",
+ "d1_complete": true,
+ "fires_of_5": {
+  "200000": 0,
+  "500000": 1,
+  "1000000": 4,
+  "2000000": 5
+ },
+ "mean_gap": {
+  "200000": 0.43907008651978,
+  "500000": 4.645089631283549,
+  "1000000": 22.00252621503255,
+  "2000000": 53.22000611919076
+ },
+ "smallest_firing": "1000000",
+ "d2_fire": true,
+ "d2_T6c": null,
+ "d3_fire": null,
+ "forecast_outcomes": {
+  "Q1": true,
+  "Q2": true,
+  "Q3": true,
+  "Q4": null,
+  "Q5": true,
+  "Q6": false,
+  "Q7": false,
+  "Q8": true
+ },
+ "brier": 0.15964285714285714
+}
