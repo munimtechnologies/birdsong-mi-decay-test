@@ -1,0 +1,21 @@
+{
+ "gate": [
+  "AMENDMENT-8B-STAGE8B.md local a0648093d90b97c54b3f9c38e72ffcf0 remote a0648093d90b97c54b3f9c38e72ffcf0 same",
+  "stage8b.py local b3cf83737d9fdf2a2945f0f30212398b remote b3cf83737d9fdf2a2945f0f30212398b same",
+  "grade8b.py local f6070958f89e736b1b0664414e0962d3 remote f6070958f89e736b1b0664414e0962d3 same",
+  "gate8b.py local 9d910ecc51e07e2d65858b6c903d74a8 remote 9d910ecc51e07e2d65858b6c903d74a8 same",
+  "test_stage8b.py local bd79f06f1ded5e18b2264e3a7e5bc5e0 remote bd79f06f1ded5e18b2264e3a7e5bc5e0 same"
+ ],
+ "lib": "/tmp/mv2-stage8b",
+ "lib_sha256": {
+  "mi_decay.py": "12068ae4f0526f8dda457917fd6f72dfcc36e0bcc61782fe52a9b83d5cf3fab8",
+  "stage8.py": "cb38aa88629473035993585690f763c93ccd01a04d00cad7edddaf6478f21f67",
+  "grade8.py": "1a2aa9bd6ea46c914b3765c4ed67d3b75d26df49b05e0e69bd9ff74543b86d1e"
+ },
+ "lib_sha256_lf": {
+  "mi_decay.py": "12068ae4f0526f8dda457917fd6f72dfcc36e0bcc61782fe52a9b83d5cf3fab8",
+  "stage8.py": "cb38aa88629473035993585690f763c93ccd01a04d00cad7edddaf6478f21f67",
+  "grade8.py": "1a2aa9bd6ea46c914b3765c4ed67d3b75d26df49b05e0e69bd9ff74543b86d1e"
+ },
+ "utc": "2026-11-29T04:59:15Z"
+}

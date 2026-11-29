@@ -1,0 +1,187 @@
+{
+ "stage": "8B",
+ "seed": 20261128,
+ "scale": 1.0,
+ "worlds": {
+  "F2_pooled_individuals": 400,
+  "F6_high_order_markov": 100,
+  "F7_pooled_shared_alphabet": 100,
+  "L2_fgn_h07": 100,
+  "L3_fgn_h09": 100,
+  "L4_shared_alphabet_heavy_bouts": 100,
+  "R1_lin_tegmark_k5_d12": 100,
+  "R5_pooled_recursive_birds": 100
+ },
+ "primary_criterion": "C8: powerlaw has the lowest AICc of exponential, powerlaw, composite",
+ "secondary_criterion": "C8R: C8 and AICc(exponential) - AICc(powerlaw) >= 10",
+ "summary": {
+  "F2_pooled_individuals": {
+   "worlds": 400,
+   "c8_fires": 15,
+   "c8r_fires": 15,
+   "composite_strong_fires": 367,
+   "best_counts": {
+    "powerlaw": 15,
+    "composite": 385,
+    "exponential": 0,
+    "none": 0
+   }
+  },
+  "F6_high_order_markov": {
+   "worlds": 100,
+   "c8_fires": 13,
+   "c8r_fires": 2,
+   "composite_strong_fires": 0,
+   "best_counts": {
+    "powerlaw": 13,
+    "composite": 3,
+    "exponential": 84,
+    "none": 0
+   }
+  },
+  "F7_pooled_shared_alphabet": {
+   "worlds": 100,
+   "c8_fires": 0,
+   "c8r_fires": 0,
+   "composite_strong_fires": 65,
+   "best_counts": {
+    "powerlaw": 0,
+    "composite": 100,
+    "exponential": 0,
+    "none": 0
+   }
+  },
+  "L2_fgn_h07": {
+   "worlds": 100,
+   "c8_fires": 30,
+   "c8r_fires": 30,
+   "composite_strong_fires": 14,
+   "best_counts": {
+    "powerlaw": 30,
+    "composite": 70,
+    "exponential": 0,
+    "none": 0
+   }
+  },
+  "L3_fgn_h09": {
+   "worlds": 100,
+   "c8_fires": 0,
+   "c8r_fires": 0,
+   "composite_strong_fires": 100,
+   "best_counts": {
+    "powerlaw": 0,
+    "composite": 100,
+    "exponential": 0,
+    "none": 0
+   }
+  },
+  "L4_shared_alphabet_heavy_bouts": {
+   "worlds": 100,
+   "c8_fires": 1,
+   "c8r_fires": 1,
+   "composite_strong_fires": 93,
+   "best_counts": {
+    "powerlaw": 1,
+    "composite": 99,
+    "exponential": 0,
+    "none": 0
+   }
+  },
+  "R1_lin_tegmark_k5_d12": {
+   "worlds": 100,
+   "c8_fires": 58,
+   "c8r_fires": 48,
+   "composite_strong_fires": 2,
+   "best_counts": {
+    "powerlaw": 58,
+    "composite": 34,
+    "exponential": 8,
+    "none": 0
+   }
+  },
+  "R5_pooled_recursive_birds": {
+   "worlds": 100,
+   "c8_fires": 80,
+   "c8r_fires": 80,
+   "composite_strong_fires": 2,
+   "best_counts": {
+    "powerlaw": 80,
+    "composite": 20,
+    "exponential": 0,
+    "none": 0
+   }
+  }
+ },
+ "grade_c8": {
+  "verdict": "NOT_SPECIFIC",
+  "rates": {
+   "F2_pooled_individuals": 0.0375,
+   "F6_high_order_markov": 0.13,
+   "F7_pooled_shared_alphabet": 0.0,
+   "L2_fgn_h07": 0.3,
+   "L3_fgn_h09": 0.0,
+   "L4_shared_alphabet_heavy_bouts": 0.01,
+   "R1_lin_tegmark_k5_d12": 0.58,
+   "R5_pooled_recursive_birds": 0.8
+  },
+  "finite_bounds": {
+   "F2_pooled_individuals": [
+    0.02113767478434836,
+    0.06109697662390205
+   ],
+   "F6_high_order_markov": [
+    0.07107304618542942,
+    0.2120406770874496
+   ],
+   "F7_pooled_shared_alphabet": [
+    0.0,
+    0.03621669264517642
+   ]
+  },
+  "false_alarm_ok": false,
+  "detection_ok": true,
+  "max_long_memory_rate": 0.3
+ },
+ "grade_c8r": {
+  "verdict": "CALIBRATED_LONG_MEMORY_SIGNATURE",
+  "rates": {
+   "F2_pooled_individuals": 0.0375,
+   "F6_high_order_markov": 0.02,
+   "F7_pooled_shared_alphabet": 0.0,
+   "L2_fgn_h07": 0.3,
+   "L3_fgn_h09": 0.0,
+   "L4_shared_alphabet_heavy_bouts": 0.01,
+   "R1_lin_tegmark_k5_d12": 0.48,
+   "R5_pooled_recursive_birds": 0.8
+  },
+  "finite_bounds": {
+   "F2_pooled_individuals": [
+    0.02113767478434836,
+    0.06109697662390205
+   ],
+   "F6_high_order_markov": [
+    0.002431336823942587,
+    0.0703839324710695
+   ],
+   "F7_pooled_shared_alphabet": [
+    0.0,
+    0.03621669264517642
+   ]
+  },
+  "false_alarm_ok": true,
+  "detection_ok": true,
+  "max_long_memory_rate": 0.3
+ },
+ "forecast_outcomes": {
+  "Q1": true,
+  "Q2": false,
+  "Q3": true,
+  "Q4": false,
+  "Q5": false,
+  "Q6": true,
+  "Q7": false,
+  "Q8": false
+ },
+ "brier": 0.171875,
+ "runtime_s": 17155.562366962433
+}
