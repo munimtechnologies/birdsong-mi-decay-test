@@ -1,0 +1,24 @@
+{
+ "about": "Chart values for stages 6D and 6E of birdsong-mi-decay-test, derived by hand from results/stage6d/stage6d.json and results/stage6e/stage6e.json and re-derived by test_reading_stage6e.py. Stage 6B values are copied from results/stage6b/size_curve.json (READING-STAGE6B.md). MV2, Munim, Inc.; made with AI agents working in MV2's name; not yet checked by a human expert. CC BY 4.0.",
+ "headline_6d": "MIXED",
+ "secondary_6d": {"order": "ORDER_NOT_NEEDED", "context": "LONG_CONTEXT_NEEDED"},
+ "headline_6e": "WORD_ORDER_NEEDED",
+ "secondary_6e": {"chapter": "UTTERANCES_NEEDED", "phones": "PHONE_ORDER_NEEDED"},
+ "chart_controls_fire_pct": [
+  {"label": "Real chapters", "value": 80, "stage": "6E", "arm": "R"},
+  {"label": "Utterances reordered", "value": 80, "stage": "6D", "arm": "U"},
+  {"label": "Cut to 800 phones", "value": 0, "stage": "6D", "arm": "C"},
+  {"label": "Words shuffled", "value": 0, "stage": "6E", "arm": "WU"},
+  {"label": "Chapter word bag", "value": 0, "stage": "6E", "arm": "WC"},
+  {"label": "Phones shuffled", "value": 0, "stage": "6E", "arm": "PU"}
+ ],
+ "chart_size_fire_pct": {
+  "x_millions_of_phones": [0.2, 0.5, 1.0, 2.0],
+  "whole_chapters_stage6b": [0, 20, 80, 100],
+  "pieces_all_speakers_stage6d_B": [0, 0, 20, 80]
+ },
+ "wu_minus_r_min": -27.6327640646835,
+ "wu_minus_r_max": -6.635232490745807,
+ "c_minus_r_min": -18.178202801112235,
+ "c_minus_r_max": -3.1344534156657176
+}
