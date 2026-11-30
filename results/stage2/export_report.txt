@@ -1,0 +1,8 @@
+processed_data$data class: data.table,data.frame; rows: 42099
+columns: individual,song,syllable,meanfreq,concavity,excursion,average,min,max,bandwidth,duration,cluster_0,cluster_1,cluster_2,cluster_3,cluster_4,year,count_0,count_1,count_2,count_3,count_4,song_length
+finch_rows.tsv rows: 42099
+mi_data class: list; length: 3
+their_mi_1.tsv rows: 1218
+their_mi_2.tsv rows: 1218
+their_mi_3.tsv rows: 1218
+EXPORT OK

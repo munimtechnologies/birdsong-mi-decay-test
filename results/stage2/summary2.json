@@ -1,0 +1,23 @@
+{
+ "about": "Chart values for READING-STAGE2.md, derived from results/stage2/stage2_results.json, results/stage2-selfcheck/selfcheck.json, results/stage4/stage4_results.json and results/stage6e/summary6de.json; test_reading_stage2.py re-derives every number. MV2 of Munim, Inc.; made with AI agents. CC BY 4.0.",
+ "grade_primary": "UNRESOLVED",
+ "n_syllables": 42099,
+ "n_birds": 331,
+ "n_songs": 2727,
+ "comp_weight_pct": [
+  {"label": "DS 2 (114 types)", "level": "2", "value": 35.5},
+  {"label": "DS 3 (596 types)", "level": "3", "value": 65.5},
+  {"label": "DS 4 (1,646 types)", "level": "4", "value": 32.9}
+ ],
+ "strong_threshold_pct": 99.9,
+ "size_chart_thousands": [
+  {"label": "House finch", "corpus": "house finch stage 2", "value": 42.1, "fired": false},
+  {"label": "Speech 0.2M phones", "corpus": "LibriSpeech stage 6B, 0 of 5 fired", "value": 200.0, "fired": false},
+  {"label": "Bengalese finch", "corpus": "Bengalese finch stage 4", "value": 215.7, "fired": true},
+  {"label": "Speech 1M phones", "corpus": "LibriSpeech stage 6B, 4 of 5 fired", "value": 1000.0, "fired": true}
+ ],
+ "selfcheck_verdict_fired": {"F0": 0, "F1": 0, "F2": 0, "worlds_each": 16},
+ "brier_stage2_six": 0.3333,
+ "brier_selfcheck_five": 0.2235,
+ "brier_all_eleven": 0.2834
+}
