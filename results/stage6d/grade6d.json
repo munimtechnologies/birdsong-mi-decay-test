@@ -1,0 +1,124 @@
+{
+ "headline": "MIXED",
+ "secondary": {
+  "order": "ORDER_NOT_NEEDED",
+  "context": "LONG_CONTEXT_NEEDED"
+ },
+ "cells": [
+  {
+   "arm": "B",
+   "size": 200000,
+   "draws": 5,
+   "fires": 0,
+   "fires_so_far": 0,
+   "mean_gap": -2.347514015909894
+  },
+  {
+   "arm": "B",
+   "size": 500000,
+   "draws": 5,
+   "fires": 0,
+   "fires_so_far": 0,
+   "mean_gap": 2.179212950125526
+  },
+  {
+   "arm": "B",
+   "size": 1000000,
+   "draws": 5,
+   "fires": 1,
+   "fires_so_far": 1,
+   "mean_gap": 8.174788036677729
+  },
+  {
+   "arm": "B",
+   "size": 2000000,
+   "draws": 5,
+   "fires": 4,
+   "fires_so_far": 4,
+   "mean_gap": 25.76834356811101
+  },
+  {
+   "arm": "C",
+   "size": 1000000,
+   "draws": 5,
+   "fires": 0,
+   "fires_so_far": 0,
+   "mean_gap": 8.987565568559598
+  },
+  {
+   "arm": "F",
+   "size": 100000,
+   "draws": 5,
+   "fires": 0,
+   "fires_so_far": 0,
+   "mean_gap": 0.11499957097027505
+  },
+  {
+   "arm": "F",
+   "size": 200000,
+   "draws": 5,
+   "fires": 0,
+   "fires_so_far": 0,
+   "mean_gap": -2.5293928557287986
+  },
+  {
+   "arm": "F",
+   "size": 300000,
+   "draws": 5,
+   "fires": 0,
+   "fires_so_far": 0,
+   "mean_gap": 0.62781858023302
+  },
+  {
+   "arm": "R",
+   "size": 1000000,
+   "draws": 5,
+   "fires": 4,
+   "fires_so_far": 4,
+   "mean_gap": 22.00252621503255
+  },
+  {
+   "arm": "U",
+   "size": 1000000,
+   "draws": 5,
+   "fires": 4,
+   "fires_so_far": 4,
+   "mean_gap": 22.716330118803494
+  }
+ ],
+ "u_minus_r": {
+  "0": -2.580899195802573,
+  "1": 22.719855446781253,
+  "2": -3.0987732431103154,
+  "3": -4.116819569043031,
+  "4": -9.354343919970603
+ },
+ "c_minus_r": {
+  "0": -15.897209558022439,
+  "1": -9.748004759838977,
+  "2": -18.178202801112235,
+  "3": -3.1344534156657176,
+  "4": -18.11693269772539
+ },
+ "repro": {
+  "0": true,
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true
+ },
+ "n_rows": 50,
+ "stopped": null,
+ "peak_rss_mb": 281.92578125,
+ "forecast_outcomes": {
+  "Q1": false,
+  "Q2": false,
+  "Q3": false,
+  "Q4": true,
+  "Q5": false,
+  "Q6": true,
+  "Q7": true,
+  "Q8": true
+ },
+ "brier": 0.11347500000000002
+}

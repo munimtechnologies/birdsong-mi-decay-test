@@ -1,0 +1,14 @@
+{
+ "gate": [
+  "stage6b.py @ f02fac1 sha256 889a3eefe1d0820a8a2aff1a2e563d921e88adfcff9ed94485066c79d5d6b10f (12537 bytes)",
+  "speech_stage6.py @ f02fac1 sha256 d68a0d9d1fd884851110f7c9d74b87999949d5507b27fedbbd4dfdcca094a55c (22042 bytes)",
+  "bf_stage4.py @ f02fac1 sha256 1b2f2160a64d051711c54ee7de2d3964702097caa8fde1d94b4a011ae12268cc (31092 bytes)",
+  "mi_decay.py @ f02fac1 sha256 12068ae4f0526f8dda457917fd6f72dfcc36e0bcc61782fe52a9b83d5cf3fab8 (16528 bytes)",
+  "AMENDMENT-6D-STAGE6D-SPEAKERS.md local 69348e42f0b6b0983118e047ad333762f4e2dc030e2f660405d4af9409f16812 remote 69348e42f0b6b0983118e047ad333762f4e2dc030e2f660405d4af9409f16812 same",
+  "stage6d.py local 19d61d5d303e65913ab141959114bec085c6e2dbc72475d6f6372a1e4076fa2c remote 19d61d5d303e65913ab141959114bec085c6e2dbc72475d6f6372a1e4076fa2c same",
+  "test_stage6d.py local aa198c7082f8f6d191d5b31d5bce9c0b5b2ecbdef7521c87c5f94baba90fccff remote aa198c7082f8f6d191d5b31d5bce9c0b5b2ecbdef7521c87c5f94baba90fccff same",
+  "gate6d.py local cde369711ca2d4e861598b07134b689246e29ce2c35e023f52fb5e422d1ab11e remote cde369711ca2d4e861598b07134b689246e29ce2c35e023f52fb5e422d1ab11e same"
+ ],
+ "commit": "f02fac1e93d11d7163cff4e315abc11b8032bfec",
+ "utc": "2026-11-29T20:13:03Z"
+}
