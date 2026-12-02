@@ -1,0 +1,28 @@
+{
+ "gate": [
+  "AMENDMENT-5A-VIREO-LOADER.md local a9da9327b367df786b650857ccbb46b9 remote a9da9327b367df786b650857ccbb46b9 same",
+  "vireo_s5a.py local 272f3a5c6ec97ef8d524c5fb21db328e remote 272f3a5c6ec97ef8d524c5fb21db328e same",
+  "test_vireo_s5a.py local 943185361a8d930cdb043eb4b2940c91 remote 943185361a8d930cdb043eb4b2940c91 same",
+  "gate_s5a.py local 87fc7599c14c5e44e0af73937ff74af0 remote 87fc7599c14c5e44e0af73937ff74af0 same"
+ ],
+ "public_ok": true,
+ "utc": "2026-12-02T07:50:13Z",
+ "registered": {
+  "vireo_stage5.py": {
+   "sha256": "d77339d8eaa27e1a9bdf836dc3cbf3c060b5e318764df6736169e8c524f953ac",
+   "bytes": 22868,
+   "folder": "/work"
+  },
+  "test_vireo_stage5.py": {
+   "sha256": "3230b8506efca5abe9e99ea4e451724b8c8513b0f9b08e57a1d9d0980289f3d4",
+   "bytes": 12417,
+   "folder": "/work"
+  },
+  "get_deps.py": {
+   "sha256": "70ddf28ead817855173ed920befc002818014c6ee91e6c2de98112d58ec53104",
+   "bytes": 2403,
+   "folder": "/work"
+  }
+ },
+ "get_deps_exit": 0
+}

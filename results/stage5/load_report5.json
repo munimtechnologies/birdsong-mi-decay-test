@@ -1,0 +1,257 @@
+{
+ "amendment": "5A",
+ "fetch": {
+  "license": "CC BY 4.0",
+  "version": 1,
+  "files": [
+   "Textgrids ReadMe.txt",
+   "Textgrids.zip",
+   "Wav Files 1.rar",
+   "Wav Files 2.rar",
+   "Wav Files 3.rar"
+  ],
+  "zip_bytes": 2238310,
+  "zip_md5": "443655cbd17ee4134cd63c4d427a91f4",
+  "figshare_md5": "443655cbd17ee4134cd63c4d427a91f4",
+  "md5_ok": true
+ },
+ "s1_fetch": {
+  "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0150822.s002",
+  "bytes": 23108,
+  "sha256": "445d99cc9e0843779edaf663fd32eb9231b95cf992d9f45279093c39062c7f52",
+  "sheet": "xl/worksheets/sheet1.xml"
+ },
+ "parse": {
+  "n_textgrid": 221,
+  "n_unparsed": 0,
+  "n_no_tier0": 0,
+  "n_no_bird": 0,
+  "n_question_bird": 0,
+  "n_dated": 221,
+  "n_no_key": 0,
+  "encodings": {
+   "utf-8": 221
+  },
+  "unparsed_examples": [],
+  "s1": {
+   "n_rows": 222,
+   "n_cols": 6,
+   "n_keys": 221,
+   "key_matches_by_column": [
+    221,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "recording_column": 0,
+   "recording_header": "File name",
+   "data_rows": 221,
+   "duplicate_keys": 0,
+   "headers": [
+    "File name",
+    "Individual",
+    "Phrases in recording",
+    "Length",
+    "Recording Date",
+    "Recording Time"
+   ],
+   "bird_candidates": [
+    [
+     1,
+     14,
+     false
+    ]
+   ],
+   "bird_column": 1,
+   "bird_header": "Individual",
+   "n_birds_distinct": 14,
+   "date_column": 4,
+   "date_header": "Recording Date",
+   "n_dated": 221
+  }
+ },
+ "n_records": 221,
+ "grouping": "bird-day",
+ "birds": {
+  "AGBk": {
+   "bouts": 80,
+   "phrases": 10351,
+   "kept": true
+  },
+  "AGO": {
+   "bouts": 93,
+   "phrases": 4497,
+   "kept": true
+  },
+  "AOBu": {
+   "bouts": 114,
+   "phrases": 7047,
+   "kept": true
+  },
+  "AYO": {
+   "bouts": 20,
+   "phrases": 1355,
+   "kept": true
+  },
+  "BuRA": {
+   "bouts": 60,
+   "phrases": 4942,
+   "kept": true
+  },
+  "GRA": {
+   "bouts": 31,
+   "phrases": 3929,
+   "kept": true
+  },
+  "Gate": {
+   "bouts": 20,
+   "phrases": 1576,
+   "kept": true
+  },
+  "Gully": {
+   "bouts": 8,
+   "phrases": 2324,
+   "kept": true
+  },
+  "Meadow": {
+   "bouts": 10,
+   "phrases": 1505,
+   "kept": true
+  },
+  "ORA": {
+   "bouts": 27,
+   "phrases": 2297,
+   "kept": true
+  },
+  "RYA": {
+   "bouts": 26,
+   "phrases": 3040,
+   "kept": true
+  },
+  "WABk": {
+   "bouts": 62,
+   "phrases": 8631,
+   "kept": true
+  },
+  "YAW": {
+   "bouts": 30,
+   "phrases": 3170,
+   "kept": true
+  },
+  "YBuA": {
+   "bouts": 47,
+   "phrases": 2962,
+   "kept": true
+  }
+ },
+ "describe": {
+  "birds": {
+   "AGBk": {
+    "days": 27,
+    "bouts": 80,
+    "syllables": 10351,
+    "symbols": 56,
+    "mean_bout_len": 129.3875
+   },
+   "AGO": {
+    "days": 16,
+    "bouts": 93,
+    "syllables": 4497,
+    "symbols": 53,
+    "mean_bout_len": 48.354838709677416
+   },
+   "AOBu": {
+    "days": 13,
+    "bouts": 114,
+    "syllables": 7047,
+    "symbols": 62,
+    "mean_bout_len": 61.81578947368421
+   },
+   "AYO": {
+    "days": 8,
+    "bouts": 20,
+    "syllables": 1355,
+    "symbols": 47,
+    "mean_bout_len": 67.75
+   },
+   "BuRA": {
+    "days": 13,
+    "bouts": 60,
+    "syllables": 4942,
+    "symbols": 53,
+    "mean_bout_len": 82.36666666666666
+   },
+   "GRA": {
+    "days": 8,
+    "bouts": 31,
+    "syllables": 3929,
+    "symbols": 61,
+    "mean_bout_len": 126.74193548387096
+   },
+   "Gate": {
+    "days": 3,
+    "bouts": 20,
+    "syllables": 1576,
+    "symbols": 47,
+    "mean_bout_len": 78.8
+   },
+   "Gully": {
+    "days": 2,
+    "bouts": 8,
+    "syllables": 2324,
+    "symbols": 48,
+    "mean_bout_len": 290.5
+   },
+   "Meadow": {
+    "days": 2,
+    "bouts": 10,
+    "syllables": 1505,
+    "symbols": 44,
+    "mean_bout_len": 150.5
+   },
+   "ORA": {
+    "days": 8,
+    "bouts": 27,
+    "syllables": 2297,
+    "symbols": 47,
+    "mean_bout_len": 85.07407407407408
+   },
+   "RYA": {
+    "days": 8,
+    "bouts": 26,
+    "syllables": 3040,
+    "symbols": 48,
+    "mean_bout_len": 116.92307692307692
+   },
+   "WABk": {
+    "days": 22,
+    "bouts": 62,
+    "syllables": 8631,
+    "symbols": 57,
+    "mean_bout_len": 139.20967741935485
+   },
+   "YAW": {
+    "days": 13,
+    "bouts": 30,
+    "syllables": 3170,
+    "symbols": 53,
+    "mean_bout_len": 105.66666666666667
+   },
+   "YBuA": {
+    "days": 9,
+    "bouts": 47,
+    "syllables": 2962,
+    "symbols": 53,
+    "mean_bout_len": 63.02127659574468
+   }
+  },
+  "n_day_sequences": 152,
+  "n_bouts": 628,
+  "n_syllables": 57626
+ },
+ "n_symbols": 131,
+ "gate_failures": [],
+ "loader_ok": true
+}
