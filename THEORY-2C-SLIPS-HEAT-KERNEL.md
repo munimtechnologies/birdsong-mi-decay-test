@@ -6,6 +6,20 @@ This file is theory only, not a graded result. The registered compute job
 verdict actually fires on these chains; the grade is pending. Made with AI agents;
 no human expert has checked it. Apache-2.0 (code), CC BY 4.0 (text).
 
+## Changelog
+
+- 2026-12-02 13:49 UTC (commit 8deb7f9): first version.
+- 2026-12-02 (this version): **erratum**. The numeric table was labelled "exact MI from
+  (2)-(4)", but its MI column is the weak-dependence form, equation (4), not the exact
+  value from (2)-(3). At eta = 0.5 and short lags the two differ a lot (d = 5: 0.401 bits from
+  (4), 0.260 bits exact). The exact values, the corrected slopes and the
+  exact-over-(4) ratios are in the new section "Erratum (2026-12-02)" at the end, checked by
+  test_theory_2c_erratum.py (standard library). The original text is kept below, with
+  bracketed correction notes. Equations (1)-(7) and the qualitative conclusions are
+  unchanged. The registered job never used this table: its code (stage2c.py, exact_curve)
+  computes the exact entropy and logs exact/(4) ratios itself. Found by a re-check made with
+  AI agents before the job ran.
+
 ## The model
 
 One template of L distinct syllables is sung around a cycle. The hidden state is the
@@ -59,6 +73,10 @@ The eta-dependence is a pure prefactor K = (1 - eta)^4 / (2 ln 2): in this limit
 Any dependence of the slope on eta is therefore a saturation effect that only appears
 once MI is no longer small (when the quadratic entropy expansion breaks down).
 
+[Correction 2026-12-02: at eta = 0.5, L = 12, eps = 0.01 that saturation is large for
+d <= 50: equation (4) overstates the exact MI by 54% at d = 5 and still by 18% at d = 50.
+See the Erratum.]
+
 ## Result 3: the heat kernel on a circle
 
 With |phi_j|^{2d} ~= exp(-2d * 2*eps (1 - cos theta_j)) = exp(-z (1 - cos theta_j)) and
@@ -97,6 +115,10 @@ heat kernel of diffusion on a ring of L sites: phase diffusion of the song's pos
 
 ## Numeric verification (L = 12, eps = 0.01, eta = 0.5; K = 0.0450837)
 
+[Correction 2026-12-02: the MI column below is equation (4), not the exact MI, and the
+slopes are slopes of (4). K is 0.0450842 to seven digits; the d = 5 and d = 50 entries of
+(4) are 0.40111 and 0.12097. The S(d) column is correct. Exact values are in the Erratum.]
+
 Exact MI from (2)-(4) by hand, with z = 0.04 d and the local log-log slope between
 successive rows. Every value comes from equation (1) and the mode sum, not from data.
 
@@ -114,9 +136,16 @@ The slope rises from about 0.28 below the knee (z < 1) through ~0.5 near the kne
 behavior of (6). Over the registered window d = 10..50 the mean local slope is about
 0.62, inside the pre-registered band [0.35, 0.80] (forecast P2).
 
+[Correction 2026-12-02: for the exact MI the slope rises from 0.22 (5->10) through 0.37
+(10->20), 0.51 (20->30) and 0.61 (30->50) to 0.73 (50->100); the 10->50 slope is 0.48, not
+0.62. It is still inside the P2 band.]
+
 The asymptotic form (6) at d = 100 (z = 4) gives K*(12/sqrt(8*pi) - 1) = 0.06284,
 within 6% of the exact 0.06666; the gap closes as z grows, confirming (6) and its
 negative constant -B = -K.
+
+[Correction 2026-12-02: 0.06666 is equation (4); the exact MI at d = 100 is 0.0617, so (6)
+is within 2% of the exact value and 6% of (4).]
 
 ## What this does and does not claim
 
@@ -127,3 +156,38 @@ Youngblood composite verdict fires; that is the empirical question the registere
 answers (grades SLIPS_MIMIC / PARTIAL / EXPONENTIAL). The theory's role is to say in
 advance what the curve must look like and why a positive-coefficient composite fit
 would misread it.
+
+## Erratum (2026-12-02)
+
+Exact MI for L = 12, eps = 0.01, eta = 0.5, from equations (2)-(3): the offset law P_d by
+DFT inversion, P_d(m) = (1/12)[1 + 2 sum_{j=1..5} |phi_j|^d cos(2 pi j m / 12) +
+|phi_6|^d cos(pi m)] with m the offset from d mod 12, then Q_d = P_d / 4 + 1/16 and
+MI = sum_k Q_d(k) log2(12 Q_d(k)). Computed by hand to about 3e-5 bits (two entropy forms
+agree to 2e-5; each P_d sums to 1 to 6e-6 and its Parseval sum matches S(d)) BEFORE any code
+ran, then checked by test_theory_2c_erratum.py (circular convolution of the step law,
+standard library).
+
+| d | MI from (4), bits | exact MI, bits | exact / (4) |
+|---|---|---|---|
+| 5 | 0.40111 | 0.2601 | 0.648 |
+| 10 | 0.33050 | 0.2226 | 0.674 |
+| 20 | 0.23667 | 0.1718 | 0.726 |
+| 30 | 0.18052 | 0.1396 | 0.773 |
+| 50 | 0.12097 | 0.1021 | 0.844 |
+| 100 | 0.06665 | 0.0617 | 0.926 |
+
+Local log-log slope of the exact MI between rows: 0.22 (5->10), 0.37 (10->20), 0.51
+(20->30), 0.61 (30->50), 0.73 (50->100); 10->50: 0.48.
+
+What changes:
+- The saturation that Result 2 said "only appears once MI is no longer small" is the main
+  effect at eta = 0.5 for d <= 50: the exact curve is flatter at short lags than (4), so its
+  local slope starts lower (0.22 rather than 0.28) and climbs more slowly.
+- The "steepening" shape is still there, about as strongly: the exact slope rises by a
+  factor of 3.3 between 5->10 and 50->100 (equation (4): 0.28 -> 0.86, a factor of 3.1).
+- Forecast P2 (mean local slope over d = 10..50 in [0.35, 0.80], prior 0.55) is computed by
+  the job on the exact curve as the mean of centred local slopes at d = 10, ..., 50. From
+  the slopes above, our hand estimate of that mean is about 0.5, still inside the band. The
+  forecast and its prior are unchanged; this note does not re-register anything.
+- Checkable before the job runs: the job's "exact_over_chi2" for L12_eps0.01_eta0.5 should
+  read 0.648, 0.674, 0.726, 0.844 and 0.926 at d = 5, 10, 20, 50 and 100 (to about 0.002).
