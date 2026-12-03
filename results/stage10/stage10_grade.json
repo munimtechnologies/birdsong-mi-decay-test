@@ -1,0 +1,105 @@
+{
+ "outcomes": {
+  "P1": true,
+  "P2": true,
+  "P3": false,
+  "P4": false,
+  "P5": false
+ },
+ "n_graded": 5,
+ "brier": 0.161,
+ "predictions": [
+  {
+   "id": "P1",
+   "name": "syllable_pooled_fires",
+   "prob": 0.8,
+   "outcome": true
+  },
+  {
+   "id": "P2",
+   "name": "syllable_kgram_exceeds",
+   "prob": 0.7,
+   "outcome": true
+  },
+  {
+   "id": "P3",
+   "name": "semi_markov_matched",
+   "prob": 0.5,
+   "outcome": false
+  },
+  {
+   "id": "P4",
+   "name": "phrase_level_fires",
+   "prob": 0.35,
+   "outcome": false
+  },
+  {
+   "id": "P5",
+   "name": "every_bird_fires",
+   "prob": 0.55,
+   "outcome": false
+  }
+ ],
+ "arms": {
+  "B": {
+   "headline": "EXCEEDS_TESTED_FINITE_MEMORY",
+   "matched_at_order": null,
+   "n_by_order": {
+    "1": 22,
+    "2": 22,
+    "3": 22
+   },
+   "fires_by_order": {
+    "1": 0,
+    "2": 0,
+    "3": 0
+   },
+   "p_by_order": {
+    "1": 0.043478260869565216,
+    "2": 0.043478260869565216,
+    "3": 0.043478260869565216
+   }
+  },
+  "D": {
+   "headline": "EXCEEDS_TESTED_FINITE_MEMORY",
+   "matched_at_order": null,
+   "n_by_order": {
+    "1": 22,
+    "2": 22,
+    "3": 22
+   },
+   "fires_by_order": {
+    "1": 0,
+    "2": 0,
+    "3": 0
+   },
+   "p_by_order": {
+    "1": 0.043478260869565216,
+    "2": 0.043478260869565216,
+    "3": 0.043478260869565216
+   }
+  },
+  "C": {
+   "headline": "NO_FIRE",
+   "matched_at_order": null,
+   "n_by_order": {
+    "1": 21,
+    "2": 21,
+    "3": 21,
+    "5": 21
+   },
+   "fires_by_order": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "5": 0
+   },
+   "p_by_order": {
+    "1": 0.045454545454545456,
+    "2": 0.09090909090909091,
+    "3": 0.3181818181818182,
+    "5": 0.09090909090909091
+   }
+  }
+ }
+}

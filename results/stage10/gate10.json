@@ -1,0 +1,56 @@
+{
+ "ok": true,
+ "checked": "2026-11-30T03:13:09Z",
+ "files": [
+  {
+   "file": "AMENDMENT-10-CANARY.md",
+   "same": true,
+   "sha256_local": "ca95c6d067fd4a8fdb9027610dee782ea14b949548dd5d6ee8724e343c192f6c"
+  },
+  {
+   "file": "stage10.py",
+   "same": true,
+   "sha256_local": "9ad21257b6352a826c8a58856c08ef44815dc1616d84a7563ca7ff19362d8ffc"
+  },
+  {
+   "file": "test_stage10.py",
+   "same": true,
+   "sha256_local": "dac17f43f1f68182a8b496bca5963e6bacec1fc7b1ff5a2fbe19ffadf511331b"
+  },
+  {
+   "file": "gate10.py",
+   "same": true,
+   "sha256_local": "3826f7ea817c9f919b2ded2ea6128bc276f679ca0d1e0cea41060b392f91759b"
+  },
+  {
+   "file": "mi_decay_null/__init__.py",
+   "same": true,
+   "sha256_local": "05e522b1a778547e79f75d19607fb263aa5f35b69bac74b3bebe7376cdc8e7fb"
+  },
+  {
+   "file": "mi_decay_null/__main__.py",
+   "same": true,
+   "sha256_local": "f12698c2017330786e05bcafe39eb8f636960377f15f9e6329e2e400b6097f10"
+  },
+  {
+   "file": "mi_decay_null/estimator.py",
+   "same": true,
+   "sha256_local": "dd5c87feaa7d9b4a75743b86deb3afedf07fbe9ff803056c893f5cdfdc92beed"
+  },
+  {
+   "file": "mi_decay_null/fit.py",
+   "same": true,
+   "sha256_local": "dc90023128f4a7f237a53428b860a82090883efa3f66e1a3bbda022fa3b3dcba"
+  },
+  {
+   "file": "mi_decay_null/surrogates.py",
+   "same": true,
+   "sha256_local": "a4588ed22ef9930241b384178c8d836083b57140c4af859f5c17cfba923950bd"
+  },
+  {
+   "file": "mi_decay_null/calibration.py",
+   "same": true,
+   "sha256_local": "3987cd5d88223cbd5185291bc9f85b75ecde947ce5e4b42dbe4c2b43035185e1"
+  }
+ ]
+}
