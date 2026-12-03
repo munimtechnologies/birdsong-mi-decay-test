@@ -1,0 +1,334 @@
+{
+ "headline": "SIZE_STABLE",
+ "largest_complete_size": 900,
+ "per_kind_class": {
+  "M2_two_state": "STABLE",
+  "W0_plain_markov": "STABLE",
+  "W1_two_timescale_markov": "STABLE",
+  "W5_recursive_hierarchy": "MIXED"
+ },
+ "strong_counts": {
+  "M2_two_state": {
+   "30": [
+    2,
+    20
+   ],
+   "90": [
+    2,
+    20
+   ],
+   "300": [
+    0,
+    20
+   ],
+   "900": [
+    0,
+    10
+   ]
+  },
+  "W0_plain_markov": {
+   "30": [
+    0,
+    20
+   ],
+   "90": [
+    0,
+    20
+   ],
+   "300": [
+    0,
+    20
+   ],
+   "900": [
+    0,
+    10
+   ]
+  },
+  "W1_two_timescale_markov": {
+   "30": [
+    2,
+    20
+   ],
+   "90": [
+    1,
+    20
+   ],
+   "300": [
+    0,
+    20
+   ],
+   "900": [
+    1,
+    10
+   ]
+  },
+  "W5_recursive_hierarchy": {
+   "30": [
+    0,
+    20
+   ],
+   "90": [
+    2,
+    20
+   ],
+   "300": [
+    4,
+    20
+   ],
+   "900": [
+    2,
+    10
+   ]
+  }
+ },
+ "best_counts": {
+  "M2_two_state": {
+   "30": [
+    5,
+    20
+   ],
+   "90": [
+    4,
+    20
+   ],
+   "300": [
+    1,
+    20
+   ],
+   "900": [
+    0,
+    10
+   ]
+  },
+  "W0_plain_markov": {
+   "30": [
+    4,
+    20
+   ],
+   "90": [
+    2,
+    20
+   ],
+   "300": [
+    3,
+    20
+   ],
+   "900": [
+    2,
+    10
+   ]
+  },
+  "W1_two_timescale_markov": {
+   "30": [
+    8,
+    20
+   ],
+   "90": [
+    11,
+    20
+   ],
+   "300": [
+    6,
+    20
+   ],
+   "900": [
+    7,
+    10
+   ]
+  },
+  "W5_recursive_hierarchy": {
+   "30": [
+    9,
+    20
+   ],
+   "90": [
+    7,
+    20
+   ],
+   "300": [
+    9,
+    20
+   ],
+   "900": [
+    5,
+    10
+   ]
+  }
+ },
+ "strong_rates": {
+  "M2_two_state": {
+   "30": 0.1,
+   "90": 0.1,
+   "300": 0.0,
+   "900": 0.0
+  },
+  "W0_plain_markov": {
+   "30": 0.0,
+   "90": 0.0,
+   "300": 0.0,
+   "900": 0.0
+  },
+  "W1_two_timescale_markov": {
+   "30": 0.1,
+   "90": 0.05,
+   "300": 0.0,
+   "900": 0.1
+  },
+  "W5_recursive_hierarchy": {
+   "30": 0.0,
+   "90": 0.1,
+   "300": 0.2,
+   "900": 0.2
+  }
+ },
+ "best_rates": {
+  "M2_two_state": {
+   "30": 0.25,
+   "90": 0.2,
+   "300": 0.05,
+   "900": 0.0
+  },
+  "W0_plain_markov": {
+   "30": 0.2,
+   "90": 0.1,
+   "300": 0.15,
+   "900": 0.2
+  },
+  "W1_two_timescale_markov": {
+   "30": 0.4,
+   "90": 0.55,
+   "300": 0.3,
+   "900": 0.7
+  },
+  "W5_recursive_hierarchy": {
+   "30": 0.45,
+   "90": 0.35,
+   "300": 0.45,
+   "900": 0.5
+  }
+ },
+ "powerlaw_best_rates": {
+  "M2_two_state": {
+   "30": 0.0,
+   "90": 0.0,
+   "300": 0.0,
+   "900": 0.0
+  },
+  "W0_plain_markov": {
+   "30": 0.0,
+   "90": 0.0,
+   "300": 0.0,
+   "900": 0.0
+  },
+  "W1_two_timescale_markov": {
+   "30": 0.0,
+   "90": 0.0,
+   "300": 0.0,
+   "900": 0.0
+  },
+  "W5_recursive_hierarchy": {
+   "30": 0.45,
+   "90": 0.55,
+   "300": 0.55,
+   "900": 0.4
+  }
+ },
+ "median_gap": {
+  "M2_two_state": {
+   "30": -4.16689739802689,
+   "90": -4.504078750219236,
+   "300": -4.560537497257215,
+   "900": -5.032504878422969
+  },
+  "W0_plain_markov": {
+   "30": -4.398743443351023,
+   "90": -4.426631659188729,
+   "300": -2.935959354109748,
+   "900": -3.8819081187367033
+  },
+  "W1_two_timescale_markov": {
+   "30": -0.8294471632128761,
+   "90": 0.2848305765917587,
+   "300": -1.3675732937346226,
+   "900": 4.870984205822609
+  },
+  "W5_recursive_hierarchy": {
+   "30": 15.680925054113011,
+   "90": 45.64304377459713,
+   "300": 138.5783911055525,
+   "900": 96.6329030470246
+  }
+ },
+ "critical_size": {
+  "M2_two_state": null,
+  "W0_plain_markov": null,
+  "W1_two_timescale_markov": null,
+  "W5_recursive_hierarchy": null
+ },
+ "forecasts": [
+  {
+   "id": "F1",
+   "statement": "headline SIZE_INFLATES_FALSE_ALARMS",
+   "p": 0.35,
+   "outcome": false
+  },
+  {
+   "id": "F2",
+   "statement": "headline SIZE_STABLE",
+   "p": 0.35,
+   "outcome": true
+  },
+  {
+   "id": "F3",
+   "statement": "W0 strong fire rate at the largest graded size >= 0.5",
+   "p": 0.3,
+   "outcome": false
+  },
+  {
+   "id": "F4",
+   "statement": "M2 strong fire rate at the largest graded size >= 0.5",
+   "p": 0.2,
+   "outcome": false
+  },
+  {
+   "id": "F5",
+   "statement": "W1 strong fire rate at the largest graded size >= 0.5",
+   "p": 0.45,
+   "outcome": false
+  },
+  {
+   "id": "F6",
+   "statement": "W5 strong fire rate at the largest graded size >= 0.5",
+   "p": 0.2,
+   "outcome": false
+  },
+  {
+   "id": "F7",
+   "statement": "W5 power law best in >= 50% of worlds at the largest graded size",
+   "p": 0.65,
+   "outcome": false
+  },
+  {
+   "id": "F8",
+   "statement": "W0 median gap at the largest graded size > W0 median gap at 30 sequences",
+   "p": 0.65,
+   "outcome": true
+  },
+  {
+   "id": "F9",
+   "statement": "W0 strong fire rate at 30 sequences <= 0.15 (stage 1 had 3 of 50)",
+   "p": 0.85,
+   "outcome": true
+  },
+  {
+   "id": "F10",
+   "statement": "M2 median gap at the largest graded size > M2 median gap at 30 sequences",
+   "p": 0.5,
+   "outcome": false
+  }
+ ],
+ "brier": 0.17350000000000002,
+ "brier_n": 10,
+ "n_rows": 280,
+ "graded_at": "2026-12-03T12:01:58Z"
+}

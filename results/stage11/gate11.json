@@ -1,0 +1,11 @@
+{
+ "gate": [
+  "mi_decay.py @ f02fac1 sha256 12068ae4f0526f8dda457917fd6f72dfcc36e0bcc61782fe52a9b83d5cf3fab8 (16528 bytes)",
+  "AMENDMENT-11-SIZE-CALIBRATION.md local 85e8e47c95f1fdb1d63597baaa0bc92b4ccd138c6db0afba50809866f629d6cf remote 85e8e47c95f1fdb1d63597baaa0bc92b4ccd138c6db0afba50809866f629d6cf same",
+  "stage11.py local f5bec2fafd2c4b7441f93ae502f0f574ea447c4413ec6c4b97ec188c13ba4993 remote f5bec2fafd2c4b7441f93ae502f0f574ea447c4413ec6c4b97ec188c13ba4993 same",
+  "test_stage11.py local 97798a3422c2b52cc86c743b41e842907bcbe04c5ce4b64964a10461c66dfab3 remote 97798a3422c2b52cc86c743b41e842907bcbe04c5ce4b64964a10461c66dfab3 same",
+  "gate11.py local c30bf5810b82a574f9ff2d76916726dda6aa14fa68a42a81fd93d25b6e8e8c28 remote c30bf5810b82a574f9ff2d76916726dda6aa14fa68a42a81fd93d25b6e8e8c28 same"
+ ],
+ "commit": "f02fac1e93d11d7163cff4e315abc11b8032bfec",
+ "utc": "2026-12-03T11:15:47Z"
+}
