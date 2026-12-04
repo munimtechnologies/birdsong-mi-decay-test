@@ -1,0 +1,520 @@
+{
+ "birdDB_csv_columns": [
+  "TrackName",
+  "SubjectName",
+  "subject_importance",
+  "quality_rating",
+  "Species_short_name",
+  "Subject_species",
+  "sex",
+  "age_class",
+  "identified_by",
+  "certainty_of_species",
+  "Analysis",
+  "Analysis_date",
+  "Textgrid_file"
+ ],
+ "birdDB_csv_tracks_by_species": {
+  "BHGR": 108,
+  "CATH": 97,
+  "CAVI": 459,
+  "GST": 12,
+  "RDTHT": 7,
+  "SATH": 2,
+  "WETA": 3
+ },
+ "files": {
+  "CodefromGilmanetal2025.R": {
+   "bytes": 15977,
+   "expected_bytes": 15977,
+   "sha256": "a16ad81e30bb19acb15c2a64ff6ddaaf1551439abf7ac9037b71d866d5faec4f",
+   "size_matches": true,
+   "url": "https://ndownloader.figshare.com/files/53352794"
+  },
+  "birdDB.csv": {
+   "bytes": 117265,
+   "expected_bytes": 117265,
+   "sha256": "a210e2bbe584a48b185362f6c57426a35fd6b3abea0d603583c31999f03b2bb1",
+   "size_matches": true,
+   "url": "https://ndownloader.figshare.com/files/53352791"
+  },
+  "birdDB_all_notes.R": {
+   "bytes": 734936,
+   "expected_bytes": 734936,
+   "sha256": "cada534578323de3cbd504cc824e8e7cc79db6959204d00d237352534011dbbf",
+   "size_matches": true,
+   "url": "https://ndownloader.figshare.com/files/53352788"
+  },
+  "list_of_key_codes.csv": {
+   "bytes": 53022,
+   "expected_bytes": 53022,
+   "sha256": "7413bdffab90821c8e1bd9dcc20ec07cdc9c3e73ef10cc6b4966e000d6a2e777",
+   "size_matches": true,
+   "url": "https://ndownloader.figshare.com/files/43193289"
+  },
+  "readme.txt": {
+   "bytes": 1357,
+   "expected_bytes": 1357,
+   "sha256": "e6281f603116d8fc5a44d97b9c423c5c89106ea914b7dfcfddc3a5ec0f7f3513",
+   "size_matches": true,
+   "url": "https://ndownloader.figshare.com/files/53352785"
+  }
+ },
+ "files_by_species": {
+  "BHGR": 105,
+  "CATH": 97,
+  "CAVI": 435,
+  "GST": 11,
+  "RDTHT": 7,
+  "SATH": 2,
+  "WETA": 3
+ },
+ "files_not_one_contiguous_block_all": 0,
+ "key_codes_csv_columns": [
+  "Textgrid_file",
+  "Keycode_file"
+ ],
+ "loader": "pyreadr 0.5.9",
+ "n_rows": 112466,
+ "notes_object": "all.notes",
+ "objects": {
+  "all.notes": {
+   "columns": [
+    "X",
+    "note",
+    "duration",
+    "item",
+    "species",
+    "file"
+   ],
+   "dtypes": {
+    "X": "int32",
+    "duration": "float64",
+    "file": "object",
+    "item": "int32",
+    "note": "object",
+    "species": "object"
+   },
+   "nrow": 112466,
+   "type": "data.frame"
+  }
+ },
+ "ok": true,
+ "purpose": "structure only; no sequential statistic computed",
+ "python": "3.12.15",
+ "rows_by_species": {
+  "BHGR": 18650,
+  "CATH": 16729,
+  "CAVI": 74422,
+  "GST": 178,
+  "RDTHT": 1236,
+  "SATH": 471,
+  "WETA": 780
+ },
+ "species": {
+  "CATH": {
+   "by_key_code": {
+    "Files_Keys/CATH_2009/TRIPLELETTER_N_CA_phrases_REDO.pdf": {
+     "birds_subject_names": 1,
+     "distinct_labels_ok": 181,
+     "distinct_labels_raw": 181,
+     "duration_s": {
+      "max": 0.810727845299823,
+      "median": 0.124354727713642,
+      "min": 0.0383719690213269,
+      "nonpositive": 0
+     },
+     "files": 7,
+     "files_not_one_contiguous_block": 0,
+     "files_with_interleaved_items": 0,
+     "items_per_file": {
+      "1": 7
+     },
+     "labels_with_newline": 0,
+     "rows": 2881,
+     "rows_label_ok": 2881,
+     "rows_per_item_value": {
+      "1": 2881
+     },
+     "tokens_per_file": {
+      "max": 1123,
+      "median": 360,
+      "min": 140,
+      "n": 7,
+      "n_ge_100": 7,
+      "n_ge_200": 4,
+      "n_ge_25": 7,
+      "n_ge_400": 2,
+      "n_ge_50": 7,
+      "q25": 151.5,
+      "q75": 477.5,
+      "total": 2881
+     },
+     "tokens_per_file_item": {
+      "max": 1123,
+      "median": 360,
+      "min": 140,
+      "n": 7,
+      "n_ge_100": 7,
+      "n_ge_200": 4,
+      "n_ge_25": 7,
+      "n_ge_400": 2,
+      "n_ge_50": 7,
+      "q25": 151.5,
+      "q75": 477.5,
+      "total": 2881
+     }
+    },
+    "Files_Keys/CATH_2012/Cath_2012SMM.pdf": {
+     "birds_subject_names": 17,
+     "distinct_labels_ok": 759,
+     "distinct_labels_raw": 1492,
+     "duration_s": {
+      "max": 116.731757222419,
+      "median": 0.1601575864392705,
+      "min": 0.023552585785275,
+      "nonpositive": 0
+     },
+     "files": 90,
+     "files_not_one_contiguous_block": 0,
+     "files_with_interleaved_items": 0,
+     "items_per_file": {
+      "2": 89,
+      "3": 1
+     },
+     "labels_with_newline": 0,
+     "rows": 13848,
+     "rows_label_ok": 13003,
+     "rows_per_item_value": {
+      "1": 12979,
+      "2": 862,
+      "3": 7
+     },
+     "tokens_per_file": {
+      "max": 827,
+      "median": 98.0,
+      "min": 6,
+      "n": 90,
+      "n_ge_100": 43,
+      "n_ge_200": 25,
+      "n_ge_25": 83,
+      "n_ge_400": 7,
+      "n_ge_50": 68,
+      "q25": 50.5,
+      "q75": 204.75,
+      "total": 13848
+     },
+     "tokens_per_file_item": {
+      "max": 819,
+      "median": 19,
+      "min": 1,
+      "n": 181,
+      "n_ge_100": 39,
+      "n_ge_200": 21,
+      "n_ge_25": 81,
+      "n_ge_400": 5,
+      "n_ge_50": 64,
+      "q25": 7.0,
+      "q75": 88.0,
+      "total": 13848
+     }
+    }
+   },
+   "distinct_labels_ok": 921,
+   "distinct_labels_raw": 1654,
+   "duration_s": {
+    "max": 116.731757222419,
+    "median": 0.153181897550674,
+    "min": 0.023552585785275,
+    "nonpositive": 0
+   },
+   "files": 97,
+   "files_matched_in_birdDB_csv": 97,
+   "files_not_one_contiguous_block": 0,
+   "files_with_interleaved_items": 0,
+   "files_with_key_code": 97,
+   "items_per_file": {
+    "1": 7,
+    "2": 89,
+    "3": 1
+   },
+   "labels_with_newline": 0,
+   "rows": 16729,
+   "rows_label_ok": 15884,
+   "rows_per_item_value": {
+    "1": 15860,
+    "2": 862,
+    "3": 7
+   },
+   "tokens_per_file": {
+    "max": 1123,
+    "median": 104,
+    "min": 6,
+    "n": 97,
+    "n_ge_100": 50,
+    "n_ge_200": 29,
+    "n_ge_25": 90,
+    "n_ge_400": 9,
+    "n_ge_50": 75,
+    "q25": 52.0,
+    "q75": 223.0,
+    "total": 16729
+   },
+   "tokens_per_file_item": {
+    "max": 1123,
+    "median": 21.0,
+    "min": 1,
+    "n": 188,
+    "n_ge_100": 46,
+    "n_ge_200": 25,
+    "n_ge_25": 88,
+    "n_ge_400": 7,
+    "n_ge_50": 71,
+    "q25": 7.0,
+    "q75": 94.25,
+    "total": 16729
+   }
+  },
+  "CAVI": {
+   "by_key_code": {
+    "Files_Keys/CAVI_2010/CaViPhrases2010.pdf": {
+     "birds_subject_names": 2,
+     "distinct_labels_ok": 68,
+     "distinct_labels_raw": 88,
+     "duration_s": {
+      "max": 4.72304951184248,
+      "median": 0.359476799133702,
+      "min": 0.172035054172298,
+      "nonpositive": 0
+     },
+     "files": 13,
+     "files_not_one_contiguous_block": 0,
+     "files_with_interleaved_items": 0,
+     "items_per_file": {
+      "1": 9,
+      "2": 4
+     },
+     "labels_with_newline": 1,
+     "rows": 1160,
+     "rows_label_ok": 1140,
+     "rows_per_item_value": {
+      "1": 1141,
+      "2": 19
+     },
+     "tokens_per_file": {
+      "max": 217,
+      "median": 82,
+      "min": 12,
+      "n": 13,
+      "n_ge_100": 4,
+      "n_ge_200": 2,
+      "n_ge_25": 12,
+      "n_ge_400": 0,
+      "n_ge_50": 9,
+      "q25": 33.0,
+      "q75": 102.0,
+      "total": 1160
+     },
+     "tokens_per_file_item": {
+      "max": 213,
+      "median": 69,
+      "min": 1,
+      "n": 17,
+      "n_ge_100": 4,
+      "n_ge_200": 2,
+      "n_ge_25": 12,
+      "n_ge_400": 0,
+      "n_ge_50": 9,
+      "q25": 12.0,
+      "q75": 83.0,
+      "total": 1160
+     }
+    },
+    "Files_Keys/CAVI_2012/CaViPhrases2012.pdf": {
+     "birds_subject_names": 11,
+     "distinct_labels_ok": 115,
+     "distinct_labels_raw": 474,
+     "duration_s": {
+      "max": 4.79485087170517,
+      "median": 0.346540243196273,
+      "min": 0.126811071930667,
+      "nonpositive": 0
+     },
+     "files": 41,
+     "files_not_one_contiguous_block": 0,
+     "files_with_interleaved_items": 0,
+     "items_per_file": {
+      "1": 2,
+      "2": 35,
+      "4": 3,
+      "5": 1
+     },
+     "labels_with_newline": 6,
+     "rows": 4731,
+     "rows_label_ok": 3878,
+     "rows_per_item_value": {
+      "1": 3146,
+      "2": 995,
+      "3": 121,
+      "4": 380,
+      "5": 49,
+      "7": 12,
+      "8": 28
+     },
+     "tokens_per_file": {
+      "max": 869,
+      "median": 68,
+      "min": 11,
+      "n": 41,
+      "n_ge_100": 14,
+      "n_ge_200": 7,
+      "n_ge_25": 34,
+      "n_ge_400": 2,
+      "n_ge_50": 25,
+      "q25": 40.0,
+      "q75": 134.0,
+      "total": 4731
+     },
+     "tokens_per_file_item": {
+      "max": 415,
+      "median": 26,
+      "min": 2,
+      "n": 89,
+      "n_ge_100": 13,
+      "n_ge_200": 5,
+      "n_ge_25": 47,
+      "n_ge_400": 1,
+      "n_ge_50": 33,
+      "q25": 11.0,
+      "q75": 68.0,
+      "total": 4731
+     }
+    },
+    "Files_Keys/CaViPhrasesRH_2014.pdf": {
+     "birds_subject_names": 37,
+     "distinct_labels_ok": 135,
+     "distinct_labels_raw": 1507,
+     "duration_s": {
+      "max": 4529.79,
+      "median": 0.332398437763345,
+      "min": 0.166199218881644,
+      "nonpositive": 0
+     },
+     "files": 381,
+     "files_not_one_contiguous_block": 0,
+     "files_with_interleaved_items": 0,
+     "items_per_file": {
+      "1": 340,
+      "2": 3,
+      "5": 4,
+      "6": 22,
+      "7": 12
+     },
+     "labels_with_newline": 1,
+     "rows": 68531,
+     "rows_label_ok": 65403,
+     "rows_per_item_value": {
+      "1": 65414,
+      "2": 2150,
+      "3": 378,
+      "4": 363,
+      "5": 112,
+      "6": 65,
+      "7": 49
+     },
+     "tokens_per_file": {
+      "max": 1528,
+      "median": 91,
+      "min": 1,
+      "n": 381,
+      "n_ge_100": 181,
+      "n_ge_200": 107,
+      "n_ge_25": 327,
+      "n_ge_400": 43,
+      "n_ge_50": 266,
+      "q25": 42.0,
+      "q75": 221.0,
+      "total": 68531
+     },
+     "tokens_per_file_item": {
+      "max": 1528,
+      "median": 46.5,
+      "min": 1,
+      "n": 582,
+      "n_ge_100": 183,
+      "n_ge_200": 104,
+      "n_ge_25": 353,
+      "n_ge_400": 43,
+      "n_ge_50": 282,
+      "q25": 10.0,
+      "q75": 143.5,
+      "total": 68531
+     }
+    }
+   },
+   "distinct_labels_ok": 166,
+   "distinct_labels_raw": 1907,
+   "duration_s": {
+    "max": 4529.79,
+    "median": 0.335860921489939,
+    "min": 0.126811071930667,
+    "nonpositive": 0
+   },
+   "files": 435,
+   "files_matched_in_birdDB_csv": 435,
+   "files_not_one_contiguous_block": 0,
+   "files_with_interleaved_items": 0,
+   "files_with_key_code": 435,
+   "items_per_file": {
+    "1": 351,
+    "2": 42,
+    "4": 3,
+    "5": 5,
+    "6": 22,
+    "7": 12
+   },
+   "labels_with_newline": 8,
+   "rows": 74422,
+   "rows_label_ok": 70421,
+   "rows_per_item_value": {
+    "1": 69701,
+    "2": 3164,
+    "3": 499,
+    "4": 743,
+    "5": 161,
+    "6": 65,
+    "7": 61,
+    "8": 28
+   },
+   "tokens_per_file": {
+    "max": 1528,
+    "median": 86,
+    "min": 1,
+    "n": 435,
+    "n_ge_100": 199,
+    "n_ge_200": 116,
+    "n_ge_25": 373,
+    "n_ge_400": 45,
+    "n_ge_50": 300,
+    "q25": 41.0,
+    "q75": 214.0,
+    "total": 74422
+   },
+   "tokens_per_file_item": {
+    "max": 1528,
+    "median": 42.5,
+    "min": 1,
+    "n": 688,
+    "n_ge_100": 200,
+    "n_ge_200": 111,
+    "n_ge_25": 412,
+    "n_ge_400": 44,
+    "n_ge_50": 324,
+    "q25": 10.0,
+    "q75": 127.75,
+    "total": 74422
+   }
+  }
+ },
+ "stage": "12-probe"
+}
