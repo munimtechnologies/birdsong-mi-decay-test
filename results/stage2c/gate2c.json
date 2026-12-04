@@ -1,0 +1,30 @@
+{
+ "files": {
+  "AMENDMENT-2C-STAGE2C-SLIPS.md": {
+   "local": "b3b44b299a2fc94cfe504f3f7df4e7ec035c9579",
+   "remote": "b3b44b299a2fc94cfe504f3f7df4e7ec035c9579",
+   "match": true
+  },
+  "stage2c.py": {
+   "local": "a16b0b16425d64f5cc53f401feb75f0f8738ef3c",
+   "remote": "a16b0b16425d64f5cc53f401feb75f0f8738ef3c",
+   "match": true
+  },
+  "test_stage2c.py": {
+   "local": "16e661d03d06ac7f3199c3720b1539ee3b109a57",
+   "remote": "16e661d03d06ac7f3199c3720b1539ee3b109a57",
+   "match": true
+  },
+  "fetch_pins.py": {
+   "local": "748f3438dd76b06311d4ebe920baf5e6e97ec8ca",
+   "remote": "748f3438dd76b06311d4ebe920baf5e6e97ec8ca",
+   "match": true
+  },
+  "gate2c.py": {
+   "local": "3fdef26339f749aa122dd2460bdba974e3a7d3b6",
+   "remote": "3fdef26339f749aa122dd2460bdba974e3a7d3b6",
+   "match": true
+  }
+ },
+ "pass": true
+}
