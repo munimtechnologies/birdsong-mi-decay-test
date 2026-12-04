@@ -1,0 +1,67 @@
+{
+ "headline": "EXCEEDS_WORD_TRIGRAM",
+ "secondary": {
+  "bigram": "EXCEEDS_BIGRAM",
+  "topic": "EXCEEDS_TOPIC_TRIGRAM",
+  "unigram": "UNIGRAM_SILENT"
+ },
+ "cells": {
+  "R": {
+   "n": 5,
+   "fires": 4,
+   "fires_so_far": 4,
+   "mean_gap": 22.002526215125943
+  },
+  "W1": {
+   "n": 10,
+   "fires": 0,
+   "fires_so_far": 0,
+   "mean_gap": -2.361061974208505
+  },
+  "W2": {
+   "n": 10,
+   "fires": 0,
+   "fires_so_far": 0,
+   "mean_gap": -4.060749993303626
+  },
+  "W3": {
+   "n": 10,
+   "fires": 0,
+   "fires_so_far": 0,
+   "mean_gap": -2.29429977582313
+  },
+  "W3C": {
+   "n": 10,
+   "fires": 0,
+   "fires_so_far": 0,
+   "mean_gap": -2.19958071633785
+  }
+ },
+ "exceed_draws": {
+  "W1": 5,
+  "W2": 5,
+  "W3": 5,
+  "W3C": 5
+ },
+ "repro": {
+  "0": true,
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true
+ },
+ "n_rows": 45,
+ "stopped": null,
+ "peak_rss_mb": 441.8125,
+ "forecast_outcomes": {
+  "Q1": false,
+  "Q2": true,
+  "Q3": false,
+  "Q4": true,
+  "Q5": true,
+  "Q6": true,
+  "Q7": false,
+  "Q8": true
+ },
+ "brier": 0.17250000000000001
+}

@@ -1,0 +1,28 @@
+{
+ "gate": [
+  "AMENDMENT-5B-VIREO-REGIME.md local 1bd9147a9d66a35844b1c97f3d479e4c remote 1bd9147a9d66a35844b1c97f3d479e4c same",
+  "vireo_s5b.py local e61d9844f26d8dbea2aae93dc17a4858 remote e61d9844f26d8dbea2aae93dc17a4858 same",
+  "test_vireo_s5b.py local 51eaf4f6f065733661c1f9e61361637c remote 51eaf4f6f065733661c1f9e61361637c same",
+  "gate_s5b.py local cc378ded608fcdbe7dfcd183190e337c remote cc378ded608fcdbe7dfcd183190e337c same"
+ ],
+ "public_ok": true,
+ "utc": "2026-12-03T22:50:19Z",
+ "registered": {
+  "vireo_stage5.py": {
+   "sha256": "d77339d8eaa27e1a9bdf836dc3cbf3c060b5e318764df6736169e8c524f953ac",
+   "bytes": 22868,
+   "folder": "/work"
+  },
+  "get_deps.py": {
+   "sha256": "70ddf28ead817855173ed920befc002818014c6ee91e6c2de98112d58ec53104",
+   "bytes": 2403,
+   "folder": "/work"
+  },
+  "vireo_s5a.py": {
+   "md5n": "272f3a5c6ec97ef8d524c5fb21db328e",
+   "bytes": 14538,
+   "folder": "/work"
+  }
+ },
+ "get_deps_exit": 0
+}
