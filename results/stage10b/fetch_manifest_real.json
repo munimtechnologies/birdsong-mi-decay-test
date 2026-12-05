@@ -1,0 +1,18 @@
+{
+ "repo": "munimtechnologies/birdsong-mi-decay-test",
+ "files": {
+  "stage10-canary/stage10.py": "9ad21257b6352a826c8a58856c08ef44815dc1616d84a7563ca7ff19362d8ffc",
+  "stage10-canary/mi_decay_null/__init__.py": "05e522b1a778547e79f75d19607fb263aa5f35b69bac74b3bebe7376cdc8e7fb",
+  "stage10-canary/mi_decay_null/__main__.py": "f12698c2017330786e05bcafe39eb8f636960377f15f9e6329e2e400b6097f10",
+  "stage10-canary/mi_decay_null/calibration.py": "3987cd5d88223cbd5185291bc9f85b75ecde947ce5e4b42dbe4c2b43035185e1",
+  "stage10-canary/mi_decay_null/estimator.py": "dd5c87feaa7d9b4a75743b86deb3afedf07fbe9ff803056c893f5cdfdc92beed",
+  "stage10-canary/mi_decay_null/fit.py": "dc90023128f4a7f237a53428b860a82090883efa3f66e1a3bbda022fa3b3dcba",
+  "stage10-canary/mi_decay_null/surrogates.py": "a4588ed22ef9930241b384178c8d836083b57140c4af859f5c17cfba923950bd",
+  "stage10b-canary/stage10b.py": "98ba437951f26a87304431250589bc8c296c32faf77ce46ce980baf1f1691847",
+  "stage10b-canary/test_stage10b.py": "0452c89ba4c9d2c4b3aaeb9a7d224f53a622973a9ddfe23c4abf05d05760afb1",
+  "stage10b-canary/AMENDMENT-10B-CANARY.md": "97e322104f1ccad65596f036ccd5c17a63c40120fe4b266880c84e20378900db"
+ },
+ "main_commit": "c7ac7ff553e21de6acbaf1749509931a3d0677b6",
+ "main_commit_date": "2026-12-05T00:58:12Z",
+ "fetched_at": "2026-12-05T01:19:13Z"
+}

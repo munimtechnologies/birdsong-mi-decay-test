@@ -1,0 +1,47 @@
+{
+ "stage": "10B-canary",
+ "graded_by": "hand, by AI agents working in MV2's name, applying stage10b.grade_results as registered; not checked by a human expert",
+ "graded_at": "2026-12-05",
+ "inputs": {
+  "real": "results/stage10b/stage10b_real.json (job canary-10b-real-v1, finished 2026-12-05T02:23:12Z)",
+  "self": "results/stage10b/stage10b_self.json (job canary-10b-self-v1, finished 2026-12-05T01:15:02Z)"
+ },
+ "headline": "EXCEEDS_LONGER_FINITE_STATE_UNCHECKED",
+ "matched_cells": [],
+ "self_check": "SELF_NOT_INFORMATIVE",
+ "observed": {
+  "gap": 100.35689112337786,
+  "stage10_gap": 100.35689112337673,
+  "fire_strong": true,
+  "n_songs": 6138,
+  "n_syllables": 924514,
+  "positive_distances": 100
+ },
+ "p_by_cell": {"E7": 0.025, "J3": 0.025, "H8": 0.025, "H24": 0.025},
+ "n_by_cell": {"E7": 39, "J3": 39, "H8": 39, "H24": 39},
+ "fires_by_cell": {"E7": 0, "J3": 0, "H8": 0, "H24": 0},
+ "max_gap_by_cell": {"E7": -0.413051847, "J3": -0.255958362, "H8": -4.928571429, "H24": -3.365883190},
+ "reach_by_cell": {
+  "E7": {"min": 85, "max": 90},
+  "J3": {"min": 84, "max": 89},
+  "H8": {"min": 44, "max": 46},
+  "H24": {"min": 71, "max": 76}
+ },
+ "self_worlds": {
+  "W1": {"fire_strong": false, "gap": -4.605483231, "positive_distances": 65},
+  "W2": {"fire_strong": false, "gap": -4.496610454, "positive_distances": 66}
+ },
+ "outcomes": {"P1": true, "P2": false, "P3": false, "P4": false, "P5": false, "P6": false, "P7": null},
+ "predictions": [
+  {"id": "P1", "name": "observed_reproduces_stage10", "prob": 0.85, "outcome": true, "brier_term": 0.0225},
+  {"id": "P2", "name": "E7_matched", "prob": 0.30, "outcome": false, "brier_term": 0.09},
+  {"id": "P3", "name": "J3_matched", "prob": 0.25, "outcome": false, "brier_term": 0.0625},
+  {"id": "P4", "name": "H24_matched", "prob": 0.35, "outcome": false, "brier_term": 0.1225},
+  {"id": "P5", "name": "any_cell_matched", "prob": 0.50, "outcome": false, "brier_term": 0.25},
+  {"id": "P6", "name": "world_W1_fires", "prob": 0.40, "outcome": false, "brier_term": 0.16},
+  {"id": "P7", "name": "self_check_pass", "prob": 0.70, "outcome": null, "brier_term": null}
+ ],
+ "n_graded": 6,
+ "brier": 0.117916667,
+ "note": "P5 is scored false because the registered code (grade_results) scores any EXCEEDS headline as false; read as ungraded, the Brier score over the other five would be 0.0915."
+}
