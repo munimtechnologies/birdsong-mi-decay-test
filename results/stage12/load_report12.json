@@ -1,0 +1,160 @@
+{
+ "rows_cath": 16729,
+ "files_not_one_contiguous_block": 0,
+ "files_cath": 97,
+ "tiers_per_file": {
+  "2": 89,
+  "3": 1,
+  "1": 7
+ },
+ "label_ok_tokens_by_key_code": {
+  "Files_Keys/CATH_2012/Cath_2012SMM.pdf": 12976,
+  "Files_Keys/CATH_2009/TRIPLELETTER_N_CA_phrases_REDO.pdf": 2881
+ },
+ "key_code": "Files_Keys/CATH_2012/Cath_2012SMM.pdf",
+ "label_ok_share": 0.9997688573850065,
+ "use_label_ok_only": true,
+ "tokens_matched": 12976,
+ "tokens_unmatched": 0,
+ "matched_share": 1.0,
+ "birds": {
+  "CATH-CCCAI": {
+   "tracks": 2,
+   "phrases": 220,
+   "kept": false
+  },
+  "CATH-CCCAJ": {
+   "tracks": 1,
+   "phrases": 107,
+   "kept": false
+  },
+  "CATH-TLR1": {
+   "tracks": 8,
+   "phrases": 1402,
+   "kept": true
+  },
+  "CATH-TLR10": {
+   "tracks": 9,
+   "phrases": 701,
+   "kept": true
+  },
+  "CATH-TLR11": {
+   "tracks": 4,
+   "phrases": 261,
+   "kept": false
+  },
+  "CATH-TLR12": {
+   "tracks": 5,
+   "phrases": 670,
+   "kept": true
+  },
+  "CATH-TLR13": {
+   "tracks": 2,
+   "phrases": 63,
+   "kept": false
+  },
+  "CATH-TLR14": {
+   "tracks": 2,
+   "phrases": 324,
+   "kept": false
+  },
+  "CATH-TLR2": {
+   "tracks": 4,
+   "phrases": 1339,
+   "kept": true
+  },
+  "CATH-TLR3": {
+   "tracks": 6,
+   "phrases": 621,
+   "kept": true
+  },
+  "CATH-TLR4": {
+   "tracks": 5,
+   "phrases": 664,
+   "kept": true
+  },
+  "CATH-TLR5": {
+   "tracks": 5,
+   "phrases": 600,
+   "kept": true
+  },
+  "CATH-TLR6": {
+   "tracks": 4,
+   "phrases": 680,
+   "kept": true
+  },
+  "CATH-TLR7": {
+   "tracks": 9,
+   "phrases": 1217,
+   "kept": true
+  },
+  "CATH-TLR8": {
+   "tracks": 11,
+   "phrases": 2618,
+   "kept": true
+  },
+  "CATH-TLR9": {
+   "tracks": 13,
+   "phrases": 1489,
+   "kept": true
+  }
+ },
+ "birds_kept": [
+  "CATH-TLR1",
+  "CATH-TLR10",
+  "CATH-TLR12",
+  "CATH-TLR2",
+  "CATH-TLR3",
+  "CATH-TLR4",
+  "CATH-TLR5",
+  "CATH-TLR6",
+  "CATH-TLR7",
+  "CATH-TLR8",
+  "CATH-TLR9"
+ ],
+ "bird_sessions": 34,
+ "tracks": 79,
+ "phrases": 12001,
+ "n_symbols": 654,
+ "gate_failures": [],
+ "loader_ok": true,
+ "files": {
+  "birdDB_all_notes.R": {
+   "url": "https://ndownloader.figshare.com/files/53352788",
+   "bytes": 734936,
+   "expected_bytes": 734936,
+   "size_matches": true,
+   "sha256": "cada534578323de3cbd504cc824e8e7cc79db6959204d00d237352534011dbbf"
+  },
+  "birdDB.csv": {
+   "url": "https://ndownloader.figshare.com/files/53352791",
+   "bytes": 117265,
+   "expected_bytes": 117265,
+   "size_matches": true,
+   "sha256": "a210e2bbe584a48b185362f6c57426a35fd6b3abea0d603583c31999f03b2bb1"
+  },
+  "list_of_key_codes.csv": {
+   "url": "https://ndownloader.figshare.com/files/43193289",
+   "bytes": 53022,
+   "expected_bytes": 53022,
+   "size_matches": true,
+   "sha256": "7413bdffab90821c8e1bd9dcc20ec07cdc9c3e73ef10cc6b4966e000d6a2e777"
+  },
+  "readme.txt": {
+   "url": "https://ndownloader.figshare.com/files/53352785",
+   "bytes": 1357,
+   "expected_bytes": 1357,
+   "size_matches": true,
+   "sha256": "e6281f603116d8fc5a44d97b9c423c5c89106ea914b7dfcfddc3a5ec0f7f3513"
+  },
+  "CodefromGilmanetal2025.R": {
+   "url": "https://ndownloader.figshare.com/files/53352794",
+   "bytes": 15977,
+   "expected_bytes": 15977,
+   "size_matches": true,
+   "sha256": "a16ad81e30bb19acb15c2a64ff6ddaaf1551439abf7ac9037b71d866d5faec4f"
+  }
+ },
+ "loader": "pyreadr 0.5.9",
+ "notes_object": "all.notes"
+}

@@ -1,0 +1,60 @@
+{
+ "utc": "2026-12-06T08:32:55Z",
+ "gate": [
+  "REGISTRATION-STAGE12-THRASHER.md local 6e8fbfcbb31a2a947ff18779ec79dc4e remote 6e8fbfcbb31a2a947ff18779ec79dc4e same",
+  "thrasher_s12.py local ab4586570b831d82fb8255dfe841f4fd remote ab4586570b831d82fb8255dfe841f4fd same",
+  "test_thrasher_s12.py local 99a724687b6580be6f36bb5d8ca83303 remote 99a724687b6580be6f36bb5d8ca83303 same",
+  "gate_s12.py local 139c31c5474a0f9480cb791d66d51588 remote 139c31c5474a0f9480cb791d66d51588 same"
+ ],
+ "public_ok": true,
+ "pinned": {
+  "vireo_s5b.py": {
+   "commit": "a404fca29c14f388bebdb3aa62477fbda4d58bd8",
+   "sha256": "d5e72346554633532c0cceb955398618dd20375203de31524551f3e1ebdce3aa",
+   "bytes": 19721,
+   "folder": "/work"
+  },
+  "test_vireo_s5b.py": {
+   "commit": "a404fca29c14f388bebdb3aa62477fbda4d58bd8",
+   "sha256": "706871bd686895a994afb2937f4419db0aad4d321688acf701415828a1115484",
+   "bytes": 9294,
+   "folder": "/work"
+  },
+  "gate_s5b.py": {
+   "commit": "a404fca29c14f388bebdb3aa62477fbda4d58bd8",
+   "sha256": "22fe7f45ce169f251f6cddb720bac75ea4b3e5a0fb4f1178887a15de33837bfb",
+   "bytes": 5000,
+   "folder": "/work"
+  },
+  "AMENDMENT-5B-VIREO-REGIME.md": {
+   "commit": "a404fca29c14f388bebdb3aa62477fbda4d58bd8",
+   "sha256": "448afd327a5e5b29c1b39171a7a8da4a673bd26fe7a3ee8ddb37a946132094fc",
+   "bytes": 8147,
+   "folder": "/work"
+  },
+  "probe12.py": {
+   "commit": "6d09a2b7f12169ecee7312cdcaa7160503d2afcf",
+   "sha256": "f506569b4335cd09311e5469f5a6c5c28bfa1631db621678992305473ddd4eaa",
+   "bytes": 13866,
+   "folder": "/work"
+  }
+ },
+ "registered": {
+  "vireo_stage5.py": {
+   "sha256": "d77339d8eaa27e1a9bdf836dc3cbf3c060b5e318764df6736169e8c524f953ac",
+   "bytes": 22868,
+   "folder": "/work"
+  },
+  "get_deps.py": {
+   "sha256": "70ddf28ead817855173ed920befc002818014c6ee91e6c2de98112d58ec53104",
+   "bytes": 2403,
+   "folder": "/work"
+  },
+  "vireo_s5a.py": {
+   "md5n": "272f3a5c6ec97ef8d524c5fb21db328e",
+   "bytes": 14538,
+   "folder": "/work"
+  }
+ },
+ "get_deps_exit": 0
+}

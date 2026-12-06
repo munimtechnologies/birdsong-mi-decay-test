@@ -1,0 +1,69 @@
+{
+ "stage": "12 (California thrasher vs finite-state copies)",
+ "registration": "stage12/REGISTRATION-STAGE12-THRASHER.md",
+ "graded_at": "2026-12-06",
+ "graded_by": "by hand, following grade12() in stage12/thrasher_s12.py line by line, by AI agents working in MV2's name (MV2, Munim, Inc.); not checked by a human expert",
+ "inputs": {
+  "real": "results/stage12/stage12_results.json (job thrasher-s12-real-v1, Tango, 2026-12-06 08:28-08:42 UTC, gate public_ok, 18 + 14 unit tests passed)",
+  "selfcheck12_S5": "results/stage12-selfcheck/selfcheck12_S5.json (complete, 12 worlds, t12d_exceeds 12, t12c_exceeds 12)",
+  "selfcheck5b_S0": "results/stage5b/selfcheck5b_S0.json (complete, 12 worlds, t5bc_exceeds 1)",
+  "selfcheck5b_S1": "results/stage5b/selfcheck5b_S1.json (complete, 12 worlds, t5bc_exceeds 3)"
+ },
+ "missing": [],
+ "false_exceeds": {
+  "5B_S0": 0.08333333333333333,
+  "5B_S1": 0.25,
+  "S5": 1.0
+ },
+ "t12c_false_exceeds_S5": 1.0,
+ "over_limit": ["5B_S1", "S5"],
+ "max_false": 0.125,
+ "calibrated": false,
+ "ladder": {
+  "T12a_fire_strong": true,
+  "T12a_gap": 235.67322067445366,
+  "T12c_grade": "EXCEEDS_FINITE_STATE",
+  "T12c_null_p95": 86.75929289525696,
+  "T12c_p_upper": 0.009900990099009901,
+  "T12d_grade": "EXCEEDS_FINITE_STATE",
+  "T12d_real_gap": 236.35998159536302,
+  "T12d_null_p95": 89.35201402725016,
+  "T12d_null_max": 116.3725587865506,
+  "T12d_null_fire_rate": 0.94,
+  "T12b_p_upper": 0.9900990099009901
+ },
+ "grade": "UNRESOLVED_UNCALIBRATED",
+ "predictions": {
+  "P1_T12a_fires": {"p": 0.75, "outcome": true, "sq": 0.0625},
+  "P2_T12c_exceeds": {"p": 0.60, "outcome": true, "sq": 0.16},
+  "P3_T12d_suffices": {"p": 0.35, "outcome": false, "sq": 0.1225},
+  "P4_T12d_exceeds": {"p": 0.35, "outcome": true, "sq": 0.4225},
+  "P5_calibrated": {"p": 0.45, "outcome": false, "sq": 0.2025},
+  "P6_S5_t12c_exceeds_ge3": {"p": 0.65, "outcome": true, "sq": 0.1225},
+  "P7_H_ge2_in_half": {"p": 0.70, "outcome": true, "sq": 0.09},
+  "P8_track_order_p_le_005": {"p": 0.30, "outcome": false, "sq": 0.09},
+  "P9_lobo_all_fire": {"p": 0.60, "outcome": true, "sq": 0.16},
+  "P10_final_finite_state_suffices": {"p": 0.35, "outcome": false, "sq": 0.1225}
+ },
+ "brier_sum": 1.555,
+ "brier": 0.1555,
+ "descriptive": {
+  "birds_kept": 11,
+  "bird_sessions": 34,
+  "tracks": 79,
+  "phrases": 12001,
+  "n_symbols": 654,
+  "mean_phrases_per_track": 151.9,
+  "lobo_gap_min": 225.6974932806669,
+  "lobo_gap_max": 287.86581705778633,
+  "lobo_all_fire": true,
+  "T12b_permuted_fire_rate": 1.0,
+  "T12b_permuted_gap_p95": 296.9431773722274,
+  "chosen_k": {"1": 10, "2": 1},
+  "chosen_H": {"16": 11},
+  "regime_mixing_lam": "0.999 in all 16 regimes of all 11 birds (lam = 1 is the plain k-gram)",
+  "heldout_gain_H16_vs_H0_nats": {"CATH-TLR1": 14.47, "CATH-TLR10": 3.91, "CATH-TLR12": 3.19, "CATH-TLR2": 10.30, "CATH-TLR3": 3.76, "CATH-TLR4": 2.54, "CATH-TLR5": 4.17, "CATH-TLR6": 5.48, "CATH-TLR7": 8.31, "CATH-TLR8": 15.49, "CATH-TLR9": 7.00},
+  "composite_fit_real": {"exp_amplitude": 0.37707448258891674, "exp_rate_per_phrase": 0.006566108770100831, "exp_length_phrases": 152.3, "power_amplitude": 1.1086834835500463, "power_exponent": -1.1614389419760676},
+  "S5_theme_world_gaps": {"switch_1_25": [122.809, 54.012, 132.929, 93.843], "switch_1_50": [240.212, 201.926, 212.300, 220.614], "switch_1_100": [280.296, 298.865, 285.523, 284.135]}
+ }
+}
