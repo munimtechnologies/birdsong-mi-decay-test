@@ -1,0 +1,179 @@
+{
+ "fetch": {
+  "license": null,
+  "version": 9,
+  "archives": [
+   {
+    "name": "sober.repo1.bl26lb16.041912.wav.csv.tar.gz",
+    "bytes": 227107526,
+    "md5": "1f53121f607ca813c90fd8b111cc7688",
+    "figshare_md5": "1f53121f607ca813c90fd8b111cc7688",
+    "n_csv": 170
+   },
+   {
+    "name": "sober.repo1.bl26lb16.042012.wav.csv.tar.gz",
+    "bytes": 271818668,
+    "md5": "114fd832827dace47fe3613ab6b9504d",
+    "figshare_md5": "114fd832827dace47fe3613ab6b9504d",
+    "n_csv": 202
+   },
+   {
+    "name": "sober.repo1.bl26lb16.042112.wav.csv.tar.gz",
+    "bytes": 91072495,
+    "md5": "faf8bdec9e094a5937f84817892eeaa7",
+    "figshare_md5": "faf8bdec9e094a5937f84817892eeaa7",
+    "n_csv": 75
+   },
+   {
+    "name": "sober.repo1.gr41rd51.061912.wav.csv.tar.gz",
+    "bytes": 247515520,
+    "md5": "fa1934c7bd6aad999aa038d61afbcf7f",
+    "figshare_md5": "fa1934c7bd6aad999aa038d61afbcf7f",
+    "n_csv": 107
+   },
+   {
+    "name": "sober.repo1.gr41rd51.062012.wav.csv.tar.gz",
+    "bytes": 294997140,
+    "md5": "ed85fdf19d9b32874d3ad213cee9cac1",
+    "figshare_md5": "ed85fdf19d9b32874d3ad213cee9cac1",
+    "n_csv": 70
+   },
+   {
+    "name": "sober.repo1.gr41rd51.062112.wav.csv.tar.gz",
+    "bytes": 298109986,
+    "md5": "64ab266c1fb15349fb7c1e2be7e65177",
+    "figshare_md5": "64ab266c1fb15349fb7c1e2be7e65177",
+    "n_csv": 196
+   },
+   {
+    "name": "sober.repo1.gr41rd51.062212.wav.csv.tar.gz",
+    "bytes": 252813774,
+    "md5": "6b8574ff8652a94b114a3abc7c8ca4f6",
+    "figshare_md5": "6b8574ff8652a94b114a3abc7c8ca4f6",
+    "n_csv": 378
+   },
+   {
+    "name": "sober.repo1.gr41rd51.062312.wav.csv.tar.gz",
+    "bytes": 120784760,
+    "md5": "52800a771e454cd8d876ed37534ce789",
+    "figshare_md5": "52800a771e454cd8d876ed37534ce789",
+    "n_csv": 203
+   },
+   {
+    "name": "sober.repo1.gy6or6.032212.wav.csv.tar.gz",
+    "bytes": 122202964,
+    "md5": "9cff3aefc45607617e61f7447dbc8800",
+    "figshare_md5": "9cff3aefc45607617e61f7447dbc8800",
+    "n_csv": 230
+   },
+   {
+    "name": "sober.repo1.gy6or6.032312.wav.csv.tar.gz",
+    "bytes": 81110445,
+    "md5": "522daef2ae6fa07998103827a8afe0a0",
+    "figshare_md5": "522daef2ae6fa07998103827a8afe0a0",
+    "n_csv": 162
+   },
+   {
+    "name": "sober.repo1.gy6or6.032412.wav.csv.tar.gz",
+    "bytes": 102949085,
+    "md5": "2ba9145141afea4707d3cfa491d31c84",
+    "figshare_md5": "2ba9145141afea4707d3cfa491d31c84",
+    "n_csv": 212
+   },
+   {
+    "name": "sober.repo1.gy6or6.032512.wav.csv.tar.gz",
+    "bytes": 81427058,
+    "md5": "d5b1834b6bb93f0c2b72876f37e96a2b",
+    "figshare_md5": "d5b1834b6bb93f0c2b72876f37e96a2b",
+    "n_csv": 172
+   },
+   {
+    "name": "sober.repo1.gy6or6.032612.wav.csv.tar.gz",
+    "bytes": 19214942,
+    "md5": "4441c716563965db4c1522346f99a064",
+    "figshare_md5": "4441c716563965db4c1522346f99a064",
+    "n_csv": 39
+   },
+   {
+    "name": "sober.repo1.or60yw70.092712.wav.csv.tar.gz",
+    "bytes": 72603859,
+    "md5": "ee5a2c62c5c1bca8b9b9cb45f96c02e1",
+    "figshare_md5": "ee5a2c62c5c1bca8b9b9cb45f96c02e1",
+    "n_csv": 96
+   },
+   {
+    "name": "sober.repo1.or60yw70.092812.wav.csv.tar.gz",
+    "bytes": 45556643,
+    "md5": "e0da7d4da6719c6b76b1c638f062c338",
+    "figshare_md5": "e0da7d4da6719c6b76b1c638f062c338",
+    "n_csv": 73
+   },
+   {
+    "name": "sober.repo1.or60yw70.092912.wav.csv.tar.gz",
+    "bytes": 81159716,
+    "md5": "641c92011db8cdd92aec950ccdf7ac48",
+    "figshare_md5": "641c92011db8cdd92aec950ccdf7ac48",
+    "n_csv": 117
+   },
+   {
+    "name": "sober.repo1.or60yw70.093012.wav.csv.tar.gz",
+    "bytes": 72514467,
+    "md5": "0fa33d10f8d5a33469e29dd7ee09249e",
+    "figshare_md5": "0fa33d10f8d5a33469e29dd7ee09249e",
+    "n_csv": 111
+   },
+   {
+    "name": "sober.repo1.or60yw70.100112.wav.csv.tar.gz",
+    "bytes": 31871581,
+    "md5": "af3c1725f94a32cb159479e2e1f29a03",
+    "figshare_md5": "af3c1725f94a32cb159479e2e1f29a03",
+    "n_csv": 51
+   }
+  ]
+ },
+ "parse": {
+  "n_csv": 2664,
+  "n_bad_header": 0,
+  "n_empty": 0,
+  "bad_header_cols": [],
+  "unparsed_tars": []
+ },
+ "describe": {
+  "birds": {
+   "bl26lb16": {
+    "days": 3,
+    "bouts": 447,
+    "syllables": 70701,
+    "symbols": 20,
+    "mean_bout_len": 158.16778523489933
+   },
+   "gr41rd51": {
+    "days": 5,
+    "bouts": 954,
+    "syllables": 52788,
+    "symbols": 26,
+    "mean_bout_len": 55.333333333333336
+   },
+   "gy6or6": {
+    "days": 5,
+    "bouts": 815,
+    "syllables": 56375,
+    "symbols": 17,
+    "mean_bout_len": 69.1717791411043
+   },
+   "or60yw70": {
+    "days": 5,
+    "bouts": 448,
+    "syllables": 35876,
+    "symbols": 16,
+    "mean_bout_len": 80.08035714285714
+   }
+  },
+  "n_day_sequences": 18,
+  "n_bouts": 2664,
+  "n_syllables": 215740
+ },
+ "n_symbols": 79,
+ "gate_failures": [],
+ "loader_ok": true
+}

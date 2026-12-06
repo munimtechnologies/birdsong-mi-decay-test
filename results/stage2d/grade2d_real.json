@@ -1,0 +1,46 @@
+{
+ "stage": "2D",
+ "arm": "real (finch-clock2d-real-v1)",
+ "graded_at": "2026-12-06",
+ "graded_by": "hand, from results/stage2d/stage2d_results.json and measure2d.json, against AMENDMENT-2D-CLOCK-AND-CYCLES.md",
+ "gate": {"blob_match": true, "loader_ok": true, "n_syllables": 215740, "n_bouts": 2664, "n_day_sequences": 18, "unit_tests": "passed (rc 0)"},
+ "part_M": {
+  "classes": {"bl26lb16": "TOO_FAST", "gr41rd51": "TOO_FAST", "gy6or6": "IN_WINDOW", "or60yw70": "IN_WINDOW"},
+  "clock_xi_k4": {"bl26lb16": 5.434, "gr41rd51": 6.218, "gy6or6": 47.260, "or60yw70": 28.875},
+  "clock_xi_ci95": {"bl26lb16": [2.64, 12.57], "gr41rd51": [4.84, 7.89], "gy6or6": [39.23, 56.36], "or60yw70": [20.24, 45.03]},
+  "clock_cv": {"bl26lb16": 0.311, "gr41rd51": 0.241, "gy6or6": 0.081, "or60yw70": 0.137},
+  "clock_L": {"bl26lb16": 20.78, "gr41rd51": 14.28, "gy6or6": 12.17, "or60yw70": 21.42},
+  "headline": "CLOCK_MIXED"
+ },
+ "part_C": {
+  "pooled_clock": {"real_gap": 138.548, "copies_fire": "100/100", "copy_gap_p95": 189.362, "copies_below_real": 2, "p_upper": 0.9802, "raw_grade": "RENEWAL_SUFFICES"},
+  "pooled_fine_secondary": {"real_gap": 138.754, "copies_fire": "100/100", "copy_gap_p95": 266.229, "copy_gap_min": 221.071, "copies_below_real": 0, "p_upper": 1.0, "raw_grade": "RENEWAL_SUFFICES"},
+  "single_birds_secondary": {
+   "bl26lb16": {"real_gap": 233.824, "copies_fire": "100/100", "copy_gap_p95": 251.327, "copies_below_real": 1, "raw_grade": "RENEWAL_SUFFICES"},
+   "gr41rd51": {"real_gap": 115.252, "copies_fire": "100/100", "copy_gap_p95": 141.890, "copies_below_real": 1, "raw_grade": "RENEWAL_SUFFICES"},
+   "gy6or6": {"real_gap": -4.205, "real_fires": false, "real_best": "exponential", "copies_fire": "0/100", "copy_gap_p95": -4.055, "raw_grade": "UNRESOLVED"},
+   "or60yw70": {"real_gap": 69.482, "copies_fire": "100/100", "copy_gap_p95": 78.845, "p_upper": 0.396, "raw_grade": "RENEWAL_SUFFICES"}
+  }
+ },
+ "headline_grade": "RENEWAL_SUFFICES (stands whatever the self-check shows, by the registered rule); power (S1) pending finch-clock2d-self-v1",
+ "forecasts": {
+  "F1": {"p": 0.85, "outcome": null, "note": "theory arm, pending finch-clock2d-self-v1"},
+  "F2": {"p": 0.65, "outcome": null, "note": "theory arm, pending"},
+  "F3": {"p": 0.50, "outcome": false, "note": "headline CLOCK_MIXED, not CLOCK_TOO_FAST"},
+  "F4": {"p": 0.10, "outcome": false, "note": "headline not CLOCK_IN_WINDOW"},
+  "F5": {"p": 0.35, "outcome": true, "note": "gy6or6 and or60yw70 IN_WINDOW"},
+  "F6": {"p": 0.90, "outcome": true, "note": "pooled cycle-shuffled copies fire 100/100"},
+  "F7": {"p": 0.35, "outcome": true, "note": "pooled raw grade RENEWAL_SUFFICES"},
+  "F8": {"p": 0.50, "outcome": false, "note": "pooled raw grade not EXCEEDS_RENEWAL"},
+  "F9": {"p": 0.65, "outcome": null, "note": "self-check, pending"},
+  "F10": {"p": 0.35, "outcome": null, "note": "S1 power, pending"},
+  "F11": {"p": 0.50, "outcome": true, "note": "3 of 4 single birds RENEWAL_SUFFICES, same as pooled"}
+ },
+ "brier_partial": {"n_scored": 7, "sum_sq": 1.615, "brier": 0.2307,
+  "terms": {"F3": 0.25, "F4": 0.01, "F5": 0.4225, "F6": 0.01, "F7": 0.4225, "F8": 0.25, "F11": 0.25}},
+ "unregistered_observations": [
+  "In the pooled fine-anchor test the real gap (138.75) is below all 100 cycle-shuffled copies (min 221.07); in the pooled clock-anchor test it is below 98 of 100. Shuffling cycles makes the composite verdict stronger, not weaker. Not a registered direction; a follow-up must register it before reading it.",
+  "The bird with the steadiest clock (gy6or6, CV 0.081, clock memory 47.3 syllables) is the only bird whose own curve does not fire the composite verdict (exponential best, weight 0.89).",
+  "The diffusion formula and the exact renewal root disagree strongly at high CV: bl26lb16 formula 5.43 vs root 22.19; gr41rd51 6.22 vs 4.39; gy6or6 47.26 vs 61.17; or60yw70 28.87 vs 17.71. Classifying by the root instead gives IN_WINDOW, TOO_FAST, IN_WINDOW, MARGINAL: still CLOCK_MIXED."
+ ]
+}
