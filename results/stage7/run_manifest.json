@@ -1,0 +1,31 @@
+{
+ "job": "birdsong-mi-starling-v3",
+ "machine": "MV2's Inspiron (Ubuntu, i5-2430M, 4 threads, 15 GB), user unit mv2-starling-v3, CPUWeight=1, MemoryMax=11G",
+ "started_utc": "2026-12-07T02:18:36Z",
+ "finished_utc": "2026-12-07T22:14:40Z",
+ "status_line": "OK finished 2026-12-07T22:14:40Z",
+ "repo_main_commit_fetched": "67602876b9bdc5542578a9fc67678a9ea7446b29",
+ "fetched_files_sha256": {
+  "AMENDMENT-7-STAGE7-STARLING.md": "4e8cac0e71f4d813f64a1b9d82445dd41af1a7ef8bcc32576234909ce35c133a",
+  "starling_stage7.py": "5856e9eab4e7c6324276b665c5ba23f7f6ba97d9290302a0013e81000f98f285",
+  "gate_s7.py": "0dcc8f549264321f21703940931a55659f53491c0735486518883f9948fd6232",
+  "get_files7.py": "1cdf7e82983b5a869717a201b303205806eae813feda8139bdd8175c226cd7df",
+  "check_deps7.py": "ea90d55f74581b62bef81858262a7fb81f6a15b63b0bbaee6ab97c5d363af6bd",
+  "test_starling_stage7.py": "ef5cb77cc2c9b374919a84ac4f196395c5697885b782646851003a4a5ffa2fd1"
+ },
+ "pinned_blobs": {
+  "mi_decay.py": "83d578e3d03d130ac31f5cb4da5b3eb9bb077659",
+  "bf_stage4.py": "0a58a89e4f7b7c4ceb327d12b71ac0dd65f8ae4e"
+ },
+ "deps": "numpy 2.5.5 scipy 1.18.1 librosa 1.0.1 sklearn 1.9.1 umap 0.6.0",
+ "unit_tests": "15 tests OK in 111.3 s",
+ "steps_seconds": {
+  "load_b1066_segmentation": 40622,
+  "load_total_wallclock": 41387,
+  "selfcheck_48_worlds": 25592,
+  "stage7_primary": 2021,
+  "stage7_kmeans": 2617
+ },
+ "feature_cache": "birds b1125, b1160, b1077 were segmented in run v2 (2026-12-04/05, same code) and reused from out/data/starling/feat7_<bird>.npz; b1066 was segmented in this run (v2 stopped at its 24 h step limit on file 175 of 683)",
+ "note": "Hand-copied from the run log by AI agents working in MV2's name on 2026-12-08; the log itself is not published because it contains local paths."
+}
