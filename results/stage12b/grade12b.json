@@ -1,0 +1,29 @@
+{
+ "stage": "12B",
+ "graded_at": "2026-12-08",
+ "graded_by": "hand, from results/stage12b/stage12b_results.json against stage12b/REGISTRATION-STAGE12B-TRACKS.md",
+ "job": {"name": "thrasher-s12b-tracks-v1", "status": "ok", "gate": "passed (rc 0)", "unit_tests": "passed (rc 0)", "seconds": 491},
+ "data": {"birds": 11, "bird_months": 34, "tracks": 79, "phrases": 12001, "track_len_median": 88, "track_len_mean": 151.9},
+ "R0": {"fires": true, "gap": 232.11, "note": "stage 12 graded 235.67 with the same data and code; the estimator's internal shuffle makes the gap jitter between calls"},
+ "B1": {"fires": true, "gap": 109.47, "note": "track units: every recording its own sequence"},
+ "B2": {"fire_rate": "1/100", "gap_median": -4.39, "gap_p95": 6.41, "gap_max": 27.05, "note": "phrase order permuted inside every recording, month units"},
+ "K1": {"fire_rate": "0/100", "passes": true, "gap_max": -2.36, "mean_sig_over_all_d": -0.000147, "note": "B2 copies in track units; Proposition 1 predicts zero signal; observed"},
+ "B3": {"fire_rate": "87/100", "gap_median": 27.42, "gap_p95": 66.12, "gap_max": 92.76, "real_gap": 109.47, "copies_at_or_above_real": 0, "grade": "EXCEEDS_FINITE_STATE", "calibration": "none attached (registered); stage 12 showed this project's regime null cannot learn themes"},
+ "tail_share": 0.539,
+ "grade": "WITHIN_TRACK_ORDER",
+ "grade_check": "K1 0.00 <= 0.125 so calibrated; comp = (B2 fire rate 0.01 >= 0.5) = false; within = B1 fires = true -> WITHIN_TRACK_ORDER",
+ "forecasts": {
+  "F1": {"p": 0.65, "outcome": true, "sq": 0.1225},
+  "F2": {"p": 0.50, "outcome": false, "sq": 0.25},
+  "F3": {"p": 0.80, "outcome": true, "sq": 0.04},
+  "F4": {"p": 0.35, "outcome": false, "sq": 0.1225},
+  "F5": {"p": 0.45, "outcome": true, "sq": 0.3025},
+  "F6": {"p": 0.85, "outcome": true, "sq": 0.0225},
+  "F7": {"p": 0.50, "outcome": true, "sq": 0.25}
+ },
+ "brier": {"n_scored": 7, "sum_sq": 1.11, "brier": 0.1586},
+ "unregistered_observations": [
+  "Composition alone (B2) carries 54% of the real month-level signal at distances 50-100, yet its curve is a smooth single slow decay that the composite does not pick (1 of 100). The month-level composite verdict is a sum: a fast within-recording part plus a slow between-recording part whose reach is set by recording length (stage 12's slow length 152 phrases vs mean recording 151.9).",
+  "Within recordings the gap halves (232 -> 109) but stays above every k-gram copy, and the fitted k is 1 for 10 of 11 birds."
+ ]
+}

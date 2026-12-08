@@ -1,0 +1,46 @@
+{
+ "stage": "2D",
+ "arm": "full (finch-clock2d-real-v1 graded 2026-12-06; finch-clock2d-self-v1 graded here)",
+ "graded_at": "2026-12-08",
+ "graded_by": "hand, from results/stage2d/theory2d.json and selfcheck2d.json, against AMENDMENT-2D-CLOCK-AND-CYCLES.md",
+ "self_job": {"name": "finch-clock2d-self-v1", "status": "ok", "unit_tests": "passed (rc 0)", "gate": "passed (rc 0)", "selfcheck_seconds": 1215},
+ "part_T": {
+  "gate_T1": {"pass": true, "worst_abs_diff": 1.6653345369377348e-15},
+  "F1_cells": 16,
+  "F1_ratio_root_over_formula_range": [1.0001, 1.0507],
+  "F1_note": "all 16 cells with nominal CV <= 0.12 have xi_root / xi_formula in [0.9, 1.1]; the largest is L8 CV0.04 (1.0507, lattice correction)",
+  "F2_tail_cells": 8,
+  "F2_ratio_fit_over_root_range": [0.9850, 0.9933],
+  "high_cv_note": "at nominal CV 0.3 the formula underestimates the exact root by a factor 1.315-1.321 in every L; at CV 0.2 by 1.075"
+ },
+ "selfcheck": {
+  "n_worlds_per_kind": 12,
+  "n_copies_per_world": 40,
+  "S0": {"exceeds": 0, "suffices": 12, "unresolved": 0, "real_fires": 6},
+  "S0b": {"exceeds": 0, "suffices": 10, "unresolved": 2, "real_fires": 9},
+  "S1": {"exceeds": 0, "suffices": 12, "unresolved": 0, "real_fires": 11},
+  "calibrated": true,
+  "power_S1": "0 of 12"
+ },
+ "headline_grade": "RENEWAL_SUFFICES stands (registered rule: it stands either way). Self-check calibrated (0 of 12 false EXCEEDS in S0 and in S0b). Power against tree-ordered renditions (S1): 0 of 12. So RENEWAL_SUFFICES rules out little: this test could not have detected a recursive ordering of song cycles even where one was built in.",
+ "forecasts": {
+  "F1": {"p": 0.85, "outcome": true},
+  "F2": {"p": 0.65, "outcome": true},
+  "F3": {"p": 0.50, "outcome": false},
+  "F4": {"p": 0.10, "outcome": false},
+  "F5": {"p": 0.35, "outcome": true},
+  "F6": {"p": 0.90, "outcome": true},
+  "F7": {"p": 0.35, "outcome": true},
+  "F8": {"p": 0.50, "outcome": false},
+  "F9": {"p": 0.65, "outcome": true},
+  "F10": {"p": 0.35, "outcome": false},
+  "F11": {"p": 0.50, "outcome": true}
+ },
+ "brier": {"n_scored": 11, "sum_sq": 2.005, "brier": 0.1823,
+  "terms": {"F1": 0.0225, "F2": 0.1225, "F3": 0.25, "F4": 0.01, "F5": 0.4225, "F6": 0.01, "F7": 0.4225, "F8": 0.25, "F9": 0.1225, "F10": 0.1225, "F11": 0.25}},
+ "unregistered_observations": [
+  "Lower tail in the power world. In S1 (renditions ordered by a recursive tree) the real gap sits at or below ALL 40 cycle-shuffled copies (p_upper = 1.0) in 8 of 12 worlds and p_upper >= 0.878 in 11 of 12. Destroying the tree order between renditions made the composite 'hierarchy' verdict STRONGER, not weaker. The real Bengalese finch song sits in the same place (fine anchor: below all 100 copies; clock anchor: below 98 of 100).",
+  "But the lower tail is not clean in the exchangeable worlds either: S0b (independent variants, all four birds cut at syllable 0 in 10 of 12 worlds, including two of the three below) gives p_upper = 1.0 in 3 of 12 worlds, where exact exchangeability would give about 1 in 41 each. S0 never does (p_upper 0.22 to 0.88). Something in the S0b construction or the cut breaks exact exchangeability; not yet diagnosed. A lower-tail test therefore needs its own registered calibration before it can be read.",
+  "Mean p_upper is 0.60 in S0 and 0.59 in S0b, above the 0.5 an exact permutation test would give: a mild downward bias of the real gap relative to its copies even without order."
+ ]
+}

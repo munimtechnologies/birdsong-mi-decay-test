@@ -1,0 +1,65 @@
+{
+ "stage": "10C (canary) and THEORY-10C",
+ "graded_at": "2026-12-08",
+ "graded_by": "hand, from results/stage10c/stage10c_real.json, results/stage10c/stage10c_self.json and results/theory10c/theory10c.json, against stage10c-canary/AMENDMENT-10C-CANARY.md and theory10c/THEORY-10C-EXCHANGEABLE-SONGS.md",
+ "jobs": {
+  "canary-10c-real-v2": {"status": "ok", "unit_tests": "passed (rc 0)", "minutes": 62.2, "note": "v1 failed on Zenodo 504 errors before any analysis; v2 is the same code"},
+  "canary-10c-self-v1": {"status": "ok", "unit_tests": "passed (rc 0)"},
+  "theory10c-canary-v1": {"status": "ok", "unit_tests": "passed (rc 0)", "main_commit": "67602876b9bdc5542578a9fc67678a9ea7446b29"}
+ },
+ "data": {"birds": 3, "songs": 6138, "syllables": 924514, "syllable_types": 30, "song_length_mean": 150.6, "song_length_median": 135},
+ "observed": {"gap": 100.357, "fires": true, "positive_distances": 100},
+ "cells_10C": {
+  "PS": {"label": "within-song phrase shuffle", "copies": 39, "fires": 0, "max_gap": -5.25, "p": 0.025, "positive_distances_range": [32, 36], "merge_fallback_songs": 1},
+  "M8": {"label": "song-level mixture of phrase chains, K=8", "copies": 39, "fires": 0, "max_gap": 2.64, "p": 0.025, "positive_distances_range": [81, 87]},
+  "M24": {"label": "song-level mixture of phrase chains, K=24", "copies": 39, "fires": 0, "max_gap": -0.84, "p": 0.025, "positive_distances_range": [77, 81]}
+ },
+ "selfcheck_10C": {
+  "WM": {"status": "world does not fire (gap -4.18); SELF_NOT_INFORMATIVE"},
+  "WP": {"status": "world does not fire (gap -5.25); PS check not run"}
+ },
+ "grade_10C": "EXCEEDS_SONG_MIXTURE_UNCHECKED",
+ "grade_10C_check": "observed fires; all three cells have 39 copies; no cell has p > 0.05; PS check did not fail; self-check neither PASS nor FAIL -> EXCEEDS_SONG_MIXTURE_UNCHECKED",
+ "forecasts_10C": {
+  "P1": {"p": 0.95, "outcome": true, "sq": 0.0025},
+  "P2": {"p": 0.65, "outcome": false, "sq": 0.4225},
+  "P3": {"p": 0.35, "outcome": false, "sq": 0.1225},
+  "P4": {"p": 0.35, "outcome": false, "sq": 0.1225},
+  "P5": {"p": 0.40, "outcome": false, "sq": 0.16},
+  "P6": {"p": 0.45, "outcome": false, "sq": 0.2025},
+  "P7": {"p": 0.55, "outcome": false, "sq": 0.3025},
+  "P8": {"p": 0.60, "outcome": null, "note": "ungraded: self-check not informative"},
+  "P9": {"p": 0.90, "outcome": null, "note": "ungraded: WP world did not fire"}
+ },
+ "brier_10C": {"n_scored": 7, "sum_sq": 1.335, "brier": 0.1907},
+ "theory_worlds": {
+  "X1": {"label": "every real song with its syllables shuffled", "replicates": 20, "fires": 0, "mean_gap": -4.89, "signal_grand_mean": -2.62e-05, "signal_grand_se": 4.11e-05},
+  "X2": {"label": "8 song classes with disjoint 6-syllable alphabets, real song lengths", "replicates": 20, "fires": 0, "mean_gap": -4.85, "signal_grand_mean": 3.88e-07, "signal_grand_se": 5.50e-07},
+  "C10": {"label": "song clock: syllables drawn independently from each tenth of the song, no memory", "replicates": 20, "fires": 11, "mean_gap": 13.80, "max_gap": 36.83, "signal_grand_mean": 0.02068, "mean_curve_positive_distances": 100}
+ },
+ "forecasts_theory": {
+  "T1": {"p": 0.90, "outcome": true, "sq": 0.01},
+  "T2": {"p": 0.90, "outcome": true, "sq": 0.01},
+  "T3": {"p": 0.75, "outcome": true, "sq": 0.0625},
+  "T4": {"p": 0.35, "outcome": true, "sq": 0.4225},
+  "T5": {"p": 0.90, "outcome": true, "sq": 0.01},
+  "U1": {"p": 0.80, "outcome": true, "sq": 0.04},
+  "U2": {"p": 0.80, "outcome": true, "sq": 0.04},
+  "U3": {"p": 0.75, "outcome": true, "sq": 0.0625},
+  "U4": {"p": 0.65, "outcome": true, "sq": 0.1225},
+  "U5": {"p": 0.65, "outcome": true, "sq": 0.1225}
+ },
+ "brier_theory": {"T": 0.103, "U": 0.0775, "all_10": 0.0903},
+ "positional_mi_bits": {
+  "llb3": {"tenths": 0.257, "from_start": 0.442, "from_end": 0.210},
+  "llb11": {"tenths": 0.165, "from_start": 0.263, "from_end": 0.086},
+  "llb16": {"tenths": 0.284, "from_start": 0.368, "from_end": 0.276}
+ },
+ "curves": {
+  "note": "signal = estimator MI minus within-song shuffled baseline, as in stages 10-10C; real from stage10c_real.json observed_sig, song clock = C10 mean_sig_curve over 20 replicates from theory10c.json",
+  "distances": [1, 2, 5, 10, 20, 30, 50, 70, 100],
+  "real_canary": [2.1045, 1.9220, 1.5375, 1.1356, 0.7398, 0.4940, 0.2631, 0.1549, 0.0475],
+  "song_clock_C10": [0.03307, 0.03229, 0.03044, 0.02750, 0.02419, 0.02220, 0.01950, 0.01787, 0.01582]
+ },
+ "verdict_fire_percent": {"X1 shuffled songs": 0, "X2 eight song types": 0, "C10 song clock": 55, "PS phrase shuffle": 0, "M8 song mixture": 0, "M24 song mixture": 0, "real canary": 100}
+}
