@@ -1,0 +1,50 @@
+{
+ "stage": "10D-canary-clock",
+ "graded_by": "hand, by AI agents working in MV2's name, applying stage10d.grade_results (commit fef4d22) line by line to the two result files; the code's grade command was not run because the grading host has no shell",
+ "graded_at": "2026-12-09",
+ "real_file": "results/stage10d/stage10d_real.json",
+ "self_file": "results/stage10d/stage10d_self.json",
+ "code_commit": "fef4d22e2513b2d2183cc788b2a019ce74e165ee",
+ "runtime": {"host": "MV2's Dell, sealed container python:3.12", "numpy": "2.1.3", "scipy": "1.14.1", "fit_backend": "scipy"},
+ "headline": "EXCEEDS_CLOCK_CHAINS_UNCHECKED",
+ "base_headline": "EXCEEDS_CLOCK_CHAINS",
+ "matched_cells": [],
+ "self_check": "SELF_NOT_INFORMATIVE",
+ "self_check_families": {
+  "W-C10": {"status": "NOT_INFORMATIVE", "n_scored": 12, "n_firing": 3, "n_exceeds": 0,
+            "firing_worlds": ["C01", "C05", "C09"],
+            "descriptive_not_registered": "in the 3 firing worlds K10 copies of the world fired 13, 13 and 8 of 39 (p 0.275, 0.300, 0.100): 0 EXCEEDS of 3"},
+  "W-K10": {"status": "NOT_INFORMATIVE", "n_scored": 6, "n_firing": 0, "n_exceeds": 0}
+ },
+ "observed_gap": 100.35689112337786,
+ "outcomes": {"V1": true, "V2": false, "V3": false, "V4": false, "V5": false, "V6": false, "V7": false, "V8": null, "V9": true},
+ "n_graded": 8,
+ "brier_terms": {"V1": 0.0025, "V2": 0.0225, "V3": 0.36, "V4": 0.0625, "V5": 0.4225, "V6": 0.1225, "V7": 0.49, "V9": 0.25},
+ "brier": 0.2165625,
+ "predictions": [
+  {"id": "V1", "name": "observed_gap_within_0.01", "prob": 0.95, "outcome": true},
+  {"id": "V2", "name": "R7_fires_half", "prob": 0.15, "outcome": false},
+  {"id": "V3", "name": "K10_fires_half", "prob": 0.60, "outcome": false},
+  {"id": "V4", "name": "K10_matched", "prob": 0.25, "outcome": false},
+  {"id": "V5", "name": "K10x7_fires_half", "prob": 0.65, "outcome": false},
+  {"id": "V6", "name": "K10x7_matched", "prob": 0.35, "outcome": false},
+  {"id": "V7", "name": "WC10_fire_6_of_12", "prob": 0.70, "outcome": false},
+  {"id": "V8", "name": "self_check_calibrated", "prob": 0.65, "outcome": null},
+  {"id": "V9", "name": "headline_exceeds_clock_chains", "prob": 0.50, "outcome": true}
+ ],
+ "p_by_cell": {"R7": 0.025, "K10": 0.025, "K10x7": 0.025},
+ "fires_by_cell": {"R7": 0, "K10": 0, "K10x7": 0},
+ "n_by_cell": {"R7": 39, "K10": 39, "K10x7": 39},
+ "max_gap_by_cell": {"R7": 0.21362849164580666, "K10": -2.4836853754332537, "K10x7": 1.5044872531785245},
+ "reach_last_positive_distance": {"real": 100, "R7_min_max": [80, 85], "K10_min_max": [80, 84], "K10x7_min_max": [91, 95]},
+ "signal_at_d100": {"real": 0.047497918066554234, "R7_mean_copy": -0.04064388, "K10_mean_copy": -0.04037496, "K10x7_mean_copy": -0.01577397},
+ "w_c10_world_gaps": {"C01": 21.93, "C02": -3.15, "C03": 8.11, "C04": 5.48, "C05": 18.05, "C06": 4.00, "C07": -1.08, "C08": 0.34, "C09": 22.36, "C10": 10.85, "C11": 3.44, "C12": -4.34},
+ "w_c10_strong_fires": 3,
+ "w_c10_composite_best": 9,
+ "w_k10_world_gaps": {"K01": -3.50, "K02": -3.91, "K03": -4.30, "K04": -4.27, "K05": -4.33, "K06": -4.20},
+ "notes": [
+  "p = 0.025 is the floor for 39 copies: (1 + 0) / (1 + 39).",
+  "V8 is ungraded because the self-check was not informative (3 of 12 W-C10 worlds fired the strong verdict; 6 were required).",
+  "THEORY-10C counted fires the same way (fire_strong) and found 11 of 20 clock corpora firing; here 3 of 12 did. Under a 0.55 firing rate, 3 or fewer of 12 has probability about 0.036. The cause is not known."
+ ]
+}
