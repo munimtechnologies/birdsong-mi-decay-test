@@ -1,0 +1,20 @@
+{
+ "priors": {
+  "Q1_describe_matches": 0.9,
+  "Q2_WB_fire_majority": 0.55,
+  "Q3_WB_matched": 0.3,
+  "Q4_BM_matched": 0.45,
+  "Q5_T7B1_real_fires": 0.55,
+  "Q6_T7B1_matched": 0.5,
+  "Q7_WBM4_fire_ge6": 0.7,
+  "Q8_selfcheck_calibrated": 0.6,
+  "Q9_WTYPE_within_ge6": 0.75,
+  "Q10_headline_bout_state": 0.55
+ },
+ "selfcheck": null,
+ "grade": "LOADER_STOP",
+ "outcomes": {
+  "Q1_describe_matches": false
+ },
+ "brier": 0.81
+}

@@ -1,0 +1,131 @@
+{
+ "seed7": 20261126,
+ "labels": {
+  "b1125": {
+   "n": 5177,
+   "pca_dim": 50,
+   "hdb_min_cluster_size": 51,
+   "hdb_clusters": 41,
+   "hdb_noise_frac": 0.09155881784817461,
+   "kmeans_k": 30,
+   "seconds": 221.54070925712585
+  },
+  "b1160": {
+   "n": 11350,
+   "pca_dim": 50,
+   "hdb_min_cluster_size": 113,
+   "hdb_clusters": 34,
+   "hdb_noise_frac": 0.31198237885462554,
+   "kmeans_k": 30,
+   "seconds": 53.500587940216064
+  },
+  "b1077": {
+   "n": 18574,
+   "pca_dim": 50,
+   "hdb_min_cluster_size": 185,
+   "hdb_clusters": 33,
+   "hdb_noise_frac": 0.23565198664800258,
+   "kmeans_k": 30,
+   "seconds": 116.35665583610535
+  },
+  "b1066": {
+   "n": 22523,
+   "pca_dim": 50,
+   "hdb_min_cluster_size": 225,
+   "hdb_clusters": 44,
+   "hdb_noise_frac": 0.0786307330284598,
+   "kmeans_k": 30,
+   "seconds": 128.7934296131134
+  }
+ },
+ "describe": {
+  "birds": {
+   "b1066": {
+    "days": 7,
+    "bouts": 601,
+    "syllables": 22523,
+    "symbols": 45,
+    "mean_bout_len": 37.475873544093176
+   },
+   "b1077": {
+    "days": 24,
+    "bouts": 877,
+    "syllables": 18574,
+    "symbols": 34,
+    "mean_bout_len": 21.17901938426454
+   },
+   "b1125": {
+    "days": 7,
+    "bouts": 198,
+    "syllables": 5177,
+    "symbols": 42,
+    "mean_bout_len": 26.146464646464647
+   },
+   "b1160": {
+    "days": 9,
+    "bouts": 235,
+    "syllables": 11350,
+    "symbols": 35,
+    "mean_bout_len": 48.297872340425535
+   }
+  },
+  "n_day_sequences": 47,
+  "n_bouts": 1911,
+  "n_syllables": 57624
+ },
+ "got": {
+  "n_syllables": 57624,
+  "n_bouts": 1911,
+  "n_day_sequences": 47,
+  "n_symbols": 156
+ },
+ "want": {
+  "n_syllables": 57624,
+  "n_bouts": 1911,
+  "n_day_sequences": 47,
+  "n_symbols": 159
+ },
+ "gate_failures": [
+  "n_symbols 156 != 159"
+ ],
+ "loader_ok": false,
+ "identical_to_stage7_days": {
+  "primary": false,
+  "kmeans": false
+ },
+ "describe_kmeans": {
+  "birds": {
+   "b1066": {
+    "days": 7,
+    "bouts": 601,
+    "syllables": 22523,
+    "symbols": 30,
+    "mean_bout_len": 37.475873544093176
+   },
+   "b1077": {
+    "days": 24,
+    "bouts": 877,
+    "syllables": 18574,
+    "symbols": 30,
+    "mean_bout_len": 21.17901938426454
+   },
+   "b1125": {
+    "days": 7,
+    "bouts": 198,
+    "syllables": 5177,
+    "symbols": 30,
+    "mean_bout_len": 26.146464646464647
+   },
+   "b1160": {
+    "days": 9,
+    "bouts": 235,
+    "syllables": 11350,
+    "symbols": 30,
+    "mean_bout_len": 48.297872340425535
+   }
+  },
+  "n_day_sequences": 47,
+  "n_bouts": 1911,
+  "n_syllables": 57624
+ }
+}
