@@ -105,9 +105,31 @@ Brier = 1.7325 / 8 = 0.2166. The worst terms are our forecasts that clock-aware 
 - Fixed limits: three birds from one lab; copies fitted to all songs; tenths of the song are one
   clock resolution; AI-written and AI-graded, no human check.
 
+## Addendum 2026-12-09 (second run): the Inspiron repeat matches the Dell
+
+The same registered code (commit fef4d22) ran again on MV2's Inspiron laptop (Linux, python 3.12.16,
+numpy 2.5.5, scipy 1.18.1) against the Dell run (numpy 2.1.3, scipy 1.14.1). Compared by reading
+the "gap", "fires", "max_gap" and "p_gap" keys of stage10d_real.json and stage10d_self.json (not every
+one of the 117 individual copy gaps in the "gaps" arrays was compared, only these summary keys):
+
+- Observed real gap: 100.35689112337707 (Inspiron) vs 100.35689112337786 (Dell); difference 8e-13.
+- Real run, per cell (R7, K10, K10x7): fires 0, 0, 0 on both; p 0.025 on both; largest copy gap
+  0.21362849164655 / -2.48368537545304 / 1.50448725326352 (Inspiron) vs 0.21362849164581 /
+  -2.48368537543325 / 1.50448725317852 (Dell), differences below 1e-10.
+- Self-check: the 19 "gap" values (world observed gaps and copy-cell gaps) agree within 1.1e-8 in
+  absolute size (largest difference -3.1489684055 vs -3.1489684158); the three "fires" counts in the
+  self file are 13, 13, 8 on both.
+- Every fire/no-fire call and the grade (EXCEEDS_CLOCK_CHAINS_UNCHECKED) is therefore the same.
+
+The Inspiron outputs are committed beside the Dell ones as results/stage10d/inspiron_stage10d_real.json
+and inspiron_stage10d_self.json (the versions come from that job's log, which is not published because
+it holds local paths). So the 10D result reproduces across two machines and two numpy/scipy versions; the differences are
+at the level of optimiser tolerance. This is a reproducibility check, not a new test. The starling
+7B-2 job (a UMAP/HDBSCAN pipeline) is the one whose labels did not reproduce; it is still running.
+
 ## Next
 
-1. Compare the Inspiron run of the same jobs number by number (reproducibility).
+1. (done, see addendum above) Compare the Inspiron run of the same jobs number by number.
 2. Register stage 10E: a two-level copy (a chain of song sections, each with its own phrase chain),
    with a self-check whose worlds are built so that they fire (stage-10D lesson: clock worlds made
    by C10 fire the strong verdict too rarely to calibrate anything).
