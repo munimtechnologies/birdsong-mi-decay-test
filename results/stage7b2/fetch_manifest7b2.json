@@ -1,0 +1,39 @@
+{
+ "repo": "munimtechnologies/birdsong-mi-decay-test",
+ "commit": "fef4d22e2513b2d2183cc788b2a019ce74e165ee",
+ "fetched_at": "2026-12-09T05:34:45.894178+00:00",
+ "files": {
+  "AMENDMENT-7B-STAGE7B-STARLING-BOUTS.md": {
+   "bytes": 7177,
+   "sha256": "cc1a4b11fd8a6be3e4b1b36eed64073da4e829b573dd700e5931e7dd618bb2b2"
+  },
+  "AMENDMENT-7B2-STAGE7B-STAGE7-LABELS.md": {
+   "bytes": 4973,
+   "sha256": "d6809b8386de60d2d9a1ca4f961ee6e9796f74993cb41f1f09c04a5d580fe335"
+  },
+  "starling_stage7b.py": {
+   "bytes": 29525,
+   "sha256": "95a7cb3776a4d58867afd0b6b2f1e330147a7e949db19a5bd42e0f4832f6f02b"
+  },
+  "test_starling_stage7b.py": {
+   "bytes": 12442,
+   "sha256": "13d62da798442359a2105045a2b3c3eab39a30857322734e51d2a4c175a0ee5e"
+  },
+  "starling_stage7b2.py": {
+   "bytes": 10458,
+   "sha256": "23ea0e2ccc4af96d7b466f4f1f795f9f5e1870b5a67b6b65b0572575ce2c4d6d"
+  },
+  "test_starling_stage7b2.py": {
+   "bytes": 6898,
+   "sha256": "f9b4c481a6a88f5680227d7aa1ba851dd4dbdbd781ecb16b4ab5cc6a4281e90b"
+  },
+  "starling_stage7.py": {
+   "bytes": 28002,
+   "sha256": "5856e9eab4e7c6324276b665c5ba23f7f6ba97d9290302a0013e81000f98f285"
+  },
+  "get_files7.py": {
+   "bytes": 2106,
+   "sha256": "1cdf7e82983b5a869717a201b303205806eae813feda8139bdd8175c226cd7df"
+  }
+ }
+}

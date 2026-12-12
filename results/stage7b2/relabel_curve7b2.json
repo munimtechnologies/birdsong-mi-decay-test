@@ -1,0 +1,63 @@
+{
+ "seed": [
+  20261208,
+  7,
+  0
+ ],
+ "n_symbols": 156,
+ "describe": {
+  "birds": {
+   "b1066": {
+    "days": 7,
+    "bouts": 601,
+    "syllables": 22523,
+    "symbols": 45,
+    "mean_bout_len": 37.475873544093176
+   },
+   "b1077": {
+    "days": 24,
+    "bouts": 877,
+    "syllables": 18574,
+    "symbols": 34,
+    "mean_bout_len": 21.17901938426454
+   },
+   "b1125": {
+    "days": 7,
+    "bouts": 198,
+    "syllables": 5177,
+    "symbols": 42,
+    "mean_bout_len": 26.146464646464647
+   },
+   "b1160": {
+    "days": 9,
+    "bouts": 235,
+    "syllables": 11350,
+    "symbols": 35,
+    "mean_bout_len": 48.297872340425535
+   }
+  },
+  "n_day_sequences": 47,
+  "n_bouts": 1911,
+  "n_syllables": 57624
+ },
+ "real_day": {
+  "fire_strong": true,
+  "best": "composite",
+  "gap": 197.92157409194408,
+  "n_points": 100,
+  "w": {
+   "exponential": 1.0516621923044633e-43,
+   "powerlaw": 5.748761397050929e-104,
+   "composite": 1.0
+  },
+  "reach": 100,
+  "n_positive": 100,
+  "sig_at": {
+   "1": 1.5219730023945601,
+   "10": 0.5720949596536187,
+   "30": 0.1658715774849373,
+   "50": 0.05750031238599718,
+   "100": 0.01158201213549681
+  }
+ }
+}

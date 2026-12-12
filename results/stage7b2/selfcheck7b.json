@@ -1,0 +1,130 @@
+{
+ "seed": 20261208,
+ "n_worlds": 12,
+ "n_copies": 40,
+ "n_perm": 20,
+ "design_bouts": 1283,
+ "mixture4": {
+  "b1066": {
+   "K": 4,
+   "clusters": {
+    "0": {
+     "n_bouts": 47,
+     "n_syllables": 213,
+     "k": 1
+    },
+    "1": {
+     "n_bouts": 37,
+     "n_syllables": 281,
+     "k": 1
+    },
+    "2": {
+     "n_bouts": 201,
+     "n_syllables": 7928,
+     "k": 2
+    },
+    "3": {
+     "n_bouts": 316,
+     "n_syllables": 14101,
+     "k": 2
+    }
+   }
+  },
+  "b1077": {
+   "K": 4,
+   "clusters": {
+    "0": {
+     "n_bouts": 440,
+     "n_syllables": 16710,
+     "k": 3
+    },
+    "1": {
+     "n_bouts": 93,
+     "n_syllables": 479,
+     "k": 1
+    },
+    "2": {
+     "n_bouts": 307,
+     "n_syllables": 1092,
+     "k": 2
+    },
+    "3": {
+     "n_bouts": 37,
+     "n_syllables": 293,
+     "k": 1
+    }
+   }
+  },
+  "b1125": {
+   "K": 4,
+   "clusters": {
+    "0": {
+     "n_bouts": 53,
+     "n_syllables": 395,
+     "k": 1
+    },
+    "1": {
+     "n_bouts": 74,
+     "n_syllables": 2700,
+     "k": 2
+    },
+    "2": {
+     "n_bouts": 18,
+     "n_syllables": 109,
+     "k": 1
+    },
+    "3": {
+     "n_bouts": 53,
+     "n_syllables": 1973,
+     "k": 2
+    }
+   }
+  },
+  "b1160": {
+   "K": 4,
+   "clusters": {
+    "0": {
+     "n_bouts": 26,
+     "n_syllables": 192,
+     "k": 2
+    },
+    "1": {
+     "n_bouts": 27,
+     "n_syllables": 444,
+     "k": 2
+    },
+    "2": {
+     "n_bouts": 114,
+     "n_syllables": 6114,
+     "k": 3
+    },
+    "3": {
+     "n_bouts": 68,
+     "n_syllables": 4600,
+     "k": 3
+    }
+   }
+  }
+ },
+ "summary": {
+  "WBM4": {
+   "worlds": 12,
+   "firing": 12,
+   "exceeds_in_firing": 0,
+   "matched_in_firing": 12,
+   "informative": true,
+   "calibrated": true
+  },
+  "WTYPE": {
+   "worlds": 12,
+   "stage7_within_bout_excess": 0,
+   "stage7_rule_labels": [
+    "FINITE_STATE_SUFFICES"
+   ],
+   "t7b1_real_fires": 0,
+   "t7b1_matched": 0,
+   "wb_fire_majority": 3,
+   "wb_matched": 1
+  }
+ }
+}

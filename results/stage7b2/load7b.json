@@ -1,0 +1,197 @@
+{
+ "labels_from": "stage-7 days7.json",
+ "want": {
+  "n_syllables": 57624,
+  "n_bouts": 1911,
+  "n_day_sequences": 47,
+  "n_symbols": 159
+ },
+ "packages": {
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1",
+  "umap-learn": "0.6.0",
+  "pynndescent": "0.7.0",
+  "numba": "0.68.1",
+  "librosa": "1.0.1"
+ },
+ "label_stability": {
+  "primary": {
+   "birds": {
+    "b1066": {
+     "n_a": 22523,
+     "n_b": 22523,
+     "aligned": true,
+     "labels_a": 45,
+     "labels_b": 45,
+     "ari": 0.7909737715746367,
+     "purity_a_to_b": 0.9169293610975447,
+     "purity_b_to_a": 0.9118678684011899
+    },
+    "b1077": {
+     "n_a": 18574,
+     "n_b": 18574,
+     "aligned": true,
+     "labels_a": 34,
+     "labels_b": 34,
+     "ari": 0.2988482232211909,
+     "purity_a_to_b": 0.6868202864218801,
+     "purity_b_to_a": 0.703402605793044
+    },
+    "b1125": {
+     "n_a": 5177,
+     "n_b": 5177,
+     "aligned": true,
+     "labels_a": 44,
+     "labels_b": 42,
+     "ari": 0.6808440123039546,
+     "purity_a_to_b": 0.8574463975275256,
+     "purity_b_to_a": 0.8387096774193549
+    },
+    "b1160": {
+     "n_a": 11350,
+     "n_b": 11350,
+     "aligned": true,
+     "labels_a": 36,
+     "labels_b": 35,
+     "ari": 0.18742545135338934,
+     "purity_a_to_b": 0.5767400881057269,
+     "purity_b_to_a": 0.6044933920704846
+    }
+   },
+   "n_aligned": 4,
+   "ari_median": 0.4898461177625728,
+   "ari_min": 0.18742545135338934
+  },
+  "kmeans": {
+   "birds": {
+    "b1066": {
+     "n_a": 22523,
+     "n_b": 22523,
+     "aligned": true,
+     "labels_a": 30,
+     "labels_b": 30,
+     "ari": 1.0,
+     "purity_a_to_b": 1.0,
+     "purity_b_to_a": 1.0
+    },
+    "b1077": {
+     "n_a": 18574,
+     "n_b": 18574,
+     "aligned": true,
+     "labels_a": 30,
+     "labels_b": 30,
+     "ari": 0.97924489066069,
+     "purity_a_to_b": 0.9920857112092172,
+     "purity_b_to_a": 0.9920857112092172
+    },
+    "b1125": {
+     "n_a": 5177,
+     "n_b": 5177,
+     "aligned": true,
+     "labels_a": 30,
+     "labels_b": 30,
+     "ari": 1.0,
+     "purity_a_to_b": 1.0,
+     "purity_b_to_a": 1.0
+    },
+    "b1160": {
+     "n_a": 11350,
+     "n_b": 11350,
+     "aligned": true,
+     "labels_a": 30,
+     "labels_b": 30,
+     "ari": 0.9937861696197008,
+     "purity_a_to_b": 0.9976211453744493,
+     "purity_b_to_a": 0.9976211453744493
+    }
+   },
+   "n_aligned": 4,
+   "ari_median": 0.9968930848098504,
+   "ari_min": 0.97924489066069
+  }
+ },
+ "relabel_file": {
+  "sha256": "b487b9076610e327f966190493d2c4583462844bde8cc18d0ba054d6e7973511"
+ },
+ "days7_sha256": "7c9bf5f935d321c6dc41794995255d55d350e5a70627edca2b6e21a286e3ef7b",
+ "describe": {
+  "birds": {
+   "b1066": {
+    "days": 7,
+    "bouts": 601,
+    "syllables": 22523,
+    "symbols": 45,
+    "mean_bout_len": 37.475873544093176
+   },
+   "b1077": {
+    "days": 24,
+    "bouts": 877,
+    "syllables": 18574,
+    "symbols": 34,
+    "mean_bout_len": 21.17901938426454
+   },
+   "b1125": {
+    "days": 7,
+    "bouts": 198,
+    "syllables": 5177,
+    "symbols": 44,
+    "mean_bout_len": 26.146464646464647
+   },
+   "b1160": {
+    "days": 9,
+    "bouts": 235,
+    "syllables": 11350,
+    "symbols": 36,
+    "mean_bout_len": 48.297872340425535
+   }
+  },
+  "n_day_sequences": 47,
+  "n_bouts": 1911,
+  "n_syllables": 57624
+ },
+ "got": {
+  "n_syllables": 57624,
+  "n_bouts": 1911,
+  "n_day_sequences": 47,
+  "n_symbols": 159
+ },
+ "gate_failures": [],
+ "loader_ok": true,
+ "describe_kmeans": {
+  "birds": {
+   "b1066": {
+    "days": 7,
+    "bouts": 601,
+    "syllables": 22523,
+    "symbols": 30,
+    "mean_bout_len": 37.475873544093176
+   },
+   "b1077": {
+    "days": 24,
+    "bouts": 877,
+    "syllables": 18574,
+    "symbols": 30,
+    "mean_bout_len": 21.17901938426454
+   },
+   "b1125": {
+    "days": 7,
+    "bouts": 198,
+    "syllables": 5177,
+    "symbols": 30,
+    "mean_bout_len": 26.146464646464647
+   },
+   "b1160": {
+    "days": 9,
+    "bouts": 235,
+    "syllables": 11350,
+    "symbols": 30,
+    "mean_bout_len": 48.297872340425535
+   }
+  },
+  "n_day_sequences": 47,
+  "n_bouts": 1911,
+  "n_syllables": 57624
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "priors": {
+  "L1_gate_passes": 0.97,
+  "L2_primary_ari_median_ge_080": 0.45,
+  "L3_kmeans_ari_median_ge_090": 0.5,
+  "L4_relabelled_day_curve_fires": 0.85
+ },
+ "outcomes": {
+  "L1_gate_passes": true,
+  "L2_primary_ari_median_ge_080": false,
+  "L3_kmeans_ari_median_ge_090": true,
+  "L4_relabelled_day_curve_fires": true
+ },
+ "n_graded": 4,
+ "brier": 0.11897500000000001,
+ "primary_ari_median": 0.4898461177625728,
+ "kmeans_ari_median": 0.9968930848098504,
+ "relabelled_day": {
+  "fire_strong": true,
+  "best": "composite",
+  "gap": 197.92157409194408,
+  "n_points": 100,
+  "w": {
+   "exponential": 1.0516621923044633e-43,
+   "powerlaw": 5.748761397050929e-104,
+   "composite": 1.0
+  },
+  "reach": 100,
+  "n_positive": 100,
+  "sig_at": {
+   "1": 1.5219730023945601,
+   "10": 0.5720949596536187,
+   "30": 0.1658715774849373,
+   "50": 0.05750031238599718,
+   "100": 0.01158201213549681
+  }
+ }
+}

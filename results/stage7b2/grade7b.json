@@ -1,0 +1,115 @@
+{
+ "priors": {
+  "Q1_describe_matches": 0.9,
+  "Q2_WB_fire_majority": 0.55,
+  "Q3_WB_matched": 0.3,
+  "Q4_BM_matched": 0.45,
+  "Q5_T7B1_real_fires": 0.55,
+  "Q6_T7B1_matched": 0.5,
+  "Q7_WBM4_fire_ge6": 0.7,
+  "Q8_selfcheck_calibrated": 0.6,
+  "Q9_WTYPE_within_ge6": 0.75,
+  "Q10_headline_bout_state": 0.55
+ },
+ "selfcheck": {
+  "WBM4": {
+   "worlds": 12,
+   "firing": 12,
+   "exceeds_in_firing": 0,
+   "matched_in_firing": 12,
+   "informative": true,
+   "calibrated": true
+  },
+  "WTYPE": {
+   "worlds": 12,
+   "stage7_within_bout_excess": 0,
+   "stage7_rule_labels": [
+    "FINITE_STATE_SUFFICES"
+   ],
+   "t7b1_real_fires": 0,
+   "t7b1_matched": 0,
+   "wb_fire_majority": 3,
+   "wb_matched": 1
+  }
+ },
+ "grade": "NO_WITHIN_BOUT_VERDICT",
+ "headline": "NO_WITHIN_BOUT_VERDICT",
+ "cells": [],
+ "selfcheck_checked": true,
+ "outcomes": {
+  "Q1_describe_matches": true,
+  "Q2_WB_fire_majority": true,
+  "Q3_WB_matched": false,
+  "Q4_BM_matched": false,
+  "Q5_T7B1_real_fires": false,
+  "Q6_T7B1_matched": null,
+  "Q7_WBM4_fire_ge6": true,
+  "Q8_selfcheck_calibrated": true,
+  "Q9_WTYPE_within_ge6": false,
+  "Q10_headline_bout_state": false
+ },
+ "brier": 0.2136111111111111,
+ "real_day": {
+  "fire_strong": true,
+  "best": "composite",
+  "gap": 174.3737812580581,
+  "n_points": 100,
+  "w": {
+   "exponential": 1.3652572941332317e-38,
+   "powerlaw": 2.494649543091042e-94,
+   "composite": 1.0
+  },
+  "reach": 100,
+  "n_positive": 100,
+  "sig_at": {
+   "1": 1.5000297321742906,
+   "10": 0.5571335762897025,
+   "30": 0.15693257959445894,
+   "50": 0.058059350787626585,
+   "100": 0.012661975668548209
+  },
+  "seconds": 24.153659343719482
+ },
+ "table": {
+  "T7B1_primary": {
+   "real_fire": false,
+   "real_gap": -3.8016845872200236,
+   "copies_fire": 0.0,
+   "copy_p95": -3.4017642173492195,
+   "p": 0.09900990099009901,
+   "grade": "UNRESOLVED"
+  },
+  "WB": {
+   "real_fire": true,
+   "real_gap": 174.3737812580581,
+   "copies_fire": 0.6,
+   "copy_p95": 27.07963999303586,
+   "p": 0.009900990099009901,
+   "grade": "EXCEEDS"
+  },
+  "BM4": {
+   "real_fire": true,
+   "real_gap": 174.3737812580581,
+   "copies_fire": 1.0,
+   "copy_p95": 154.3435323354543,
+   "p": 0.009900990099009901,
+   "grade": "EXCEEDS"
+  },
+  "BM12": {
+   "real_fire": true,
+   "real_gap": 174.3737812580581,
+   "copies_fire": 1.0,
+   "copy_p95": 154.0308022128179,
+   "p": 0.009900990099009901,
+   "grade": "EXCEEDS"
+  },
+  "T7B1_kmeans": {
+   "real_fire": false,
+   "real_gap": -3.0142304190842992,
+   "copies_fire": 0.0,
+   "copy_p95": 0.8264617461174344,
+   "p": 0.26732673267326734,
+   "grade": "UNRESOLVED"
+  }
+ }
+}
