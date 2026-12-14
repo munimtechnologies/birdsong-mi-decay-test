@@ -2,11 +2,13 @@
 # Copyright 2026 MV2, Munim, Inc. Licensed under the Apache License, Version 2.0 (Apache-2.0).
 # Made with AI agents working in MV2's name.
 # Stage SEED-1 (shuffle-seed spread of the starling MI-decay gap) runner for MV2's Inspiron.
-# Start: systemd-run --user --unit=mv2-seed1 -p CPUWeight=1 -p MemoryMax=3G bash ~/mv2-discovery/run-seed1.sh
+# Start: systemd-run --user --unit=mv2-seed1b -p CPUWeight=1 -p MemoryMax=3G bash ~/mv2-discovery/run-seed1.sh
 # STATUS in the job folder: "RUNNING ..." while it runs, "OK ..." or "FAILED rc N at: ..." after.
+# 2026-12-12: the first start (folder starling-seed1) stopped at a wrong hand sum in test_seed1.py
+# before any output; that folder is kept as it is, and this run uses starling-seed1b.
 set -u
 BASE="$HOME/mv2-discovery"
-JOB="$BASE/jobs13/starling-seed1"
+JOB="${SEED1_JOB:-$BASE/jobs13/starling-seed1b}"
 PY="${PY:-$BASE/venv-s7/bin/python}"
 RAW="https://raw.githubusercontent.com/munimtechnologies/birdsong-mi-decay-test/main"
 S7="${S7:-$BASE/jobs13/birdsong-mi-starling-v3/out/data/starling/days7.json}"

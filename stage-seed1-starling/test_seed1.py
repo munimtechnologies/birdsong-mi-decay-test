@@ -2,7 +2,12 @@
 # Made with AI agents working in MV2's name. MV2, Munim, Inc., mv2@munimtech.com
 """Tests for stage SEED-1. Pure parts use hand-computed answers; the wiring test runs the whole stage
 on a small synthetic corpus with the real bf_stage4 / mi_decay modules (fetched next to this file by
-get_files7.py) and checks that one SEED-1 curve equals bf_stage4.curve_and_fit for the same rng."""
+get_files7.py) and checks that one SEED-1 curve equals bf_stage4.curve_and_fit for the same rng.
+
+Erratum 2026-12-12 (before any SEED-1 output existed): test_grade_by_hand expected 1.5075 / 7, a slip
+in adding the seven squared errors by hand; the correct sum is 1.5475 (see the comment in the test).
+The first Inspiron start stopped at that assertion (0.22107 != 0.21536) before seed1.py ran.
+seed1.py is unchanged."""
 import json
 import math
 import os
@@ -96,9 +101,10 @@ class TestPure(unittest.TestCase):
         self.assertTrue(o["S5_primary_relabel_shift_gt_sd"])  # 15 > sqrt(104) = 10.198
         self.assertTrue(o["S6_kmeans_relabel_shift_lt_sd"])   # 1 < sqrt(12.5) = 3.536
         self.assertTrue(o["S7_anchors_reproduce"])
-        # (.45^2 + .8^2 + .3^2 + .3^2 + .65^2 + .2^2 + .25^2) / 7 = 1.5075 / 7
+        # S1 .45^2 = .2025, S2 .8^2 = .64, S3 .3^2 = .09, S4 .3^2 = .09, S5 .65^2 = .4225,
+        # S6 .2^2 = .04, S7 .25^2 = .0625; sum 1.5475 (erratum: was written 1.5075)
         self.assertEqual(g["n_graded"], 7)
-        self.assertAlmostEqual(g["brier"], 1.5075 / 7)
+        self.assertAlmostEqual(g["brier"], 1.5475 / 7)
 
     def test_grade_with_failed_gate(self):
         res = self._res()
