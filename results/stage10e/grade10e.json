@@ -23,7 +23,7 @@
  "n_by_cell": {"E15": 39, "MS4": 39, "MS8": 39},
  "max_gap_by_cell": {"E15": 0.9629649123791637, "MS4": -2.223548598979505, "MS8": -2.082874879590179},
  "last_positive_distance": {"real": 100, "E15_max_over_copies": 90, "MS4_max_over_copies": 80, "MS8_max_over_copies": 82},
- "mean_signal_bits_at_distance_70": {"real": 0.1549, "E15": 0.0705, "MS4": 0.0362, "MS8": 0.0394},
+ "mean_signal_nats_at_distance_70": {"real": 0.1549, "E15": 0.0705, "MS4": 0.0362, "MS8": 0.0394},
  "em_fits": "all six Markov-switching fits (3 birds x k=4, 8) stopped at the registered 60 EM iterations without meeting tol 1e-6 (converged false); best of 5 restarts used",
  "predictions": [
   {"id": "X1", "name": "observed_gap_within_0.01", "prob": 0.95, "outcome": true, "sq_error": 0.0025},
@@ -38,5 +38,19 @@
  "brier": 0.06541666666666667,
  "brier_hand_sum": "(0.0025 + 0.0225 + 0.0625 + 0.0225 + 0.16 + 0.1225) / 6 = 0.3925 / 6",
  "copies_all_stages": {"fired": 0, "total": 507, "note": "0 of 390 through stage 10D plus 0 of 117 in stage 10E"},
- "replicate": "the same two runs were also started on the Inspiron on 2026-12-12 (units mv2-canary-10e-real / -self); their outputs are not yet compared"
+ "replicate": {
+  "compared_at": "2026-12-15",
+  "host": "inspiron (Ubuntu, systemd user units mv2-canary-10e-real / -self, lowest CPU priority)",
+  "versions": {"python": "3.12.16", "numpy": "2.5.5", "scipy": "1.18.1"},
+  "real": {"started": "2026-12-12T02:31:15Z", "finished": "2026-12-12T10:06:53Z", "status": "OK"},
+  "self": {"started": "2026-12-12T02:31:20Z", "finished": "2026-12-12T06:02:40Z", "status": "OK"},
+  "observed_gap": 100.35689112337707,
+  "fires_by_cell": {"E15": 0, "MS4": 0, "MS8": 0},
+  "p_by_cell": {"E15": 0.025, "MS4": 0.025, "MS8": 0.025},
+  "max_gap_by_cell": {"E15": 0.9629649124264574, "MS4": -2.223548598977686, "MS8": -2.082874879596204},
+  "self_worlds_firing": {"W-E15": 0, "W-MS8": 0},
+  "largest_world_gap": {"W-E15": -0.2718801862459941, "W-MS8": -2.0530341046069225},
+  "agrees": true,
+  "note": "every graded quantity agrees with the Dell run to better than 1e-10; files in results/stage10e/inspiron/"
+ }
 }
