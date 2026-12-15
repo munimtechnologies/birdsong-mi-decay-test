@@ -1,0 +1,16 @@
+{
+ "repo": "munimtechnologies/birdsong-mi-decay-test",
+ "main_commit": "38363ce4df918c20a7826ef201298bfdc11d9425",
+ "versions": {
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1"
+ },
+ "fetched_at": "2026-12-14T04:03:38.299220+00:00",
+ "files": {
+  "stage-seed1-starling/AMENDMENT-SEED1-SHUFFLE-SEED.md": "47d1fa013d5455c58974cca48071b841e7b9441f3e2133176df22fa181ff1d2c",
+  "stage-seed1-starling/seed1.py": "f3cddc0129cb3a21edddfadffb591cab69a4a79abeeb22fb67b27d8c438e0b54",
+  "stage-seed1-starling/test_seed1.py": "a40e0a7dc404f451da50491c78c61f240d5c1ba47f00b65290719f1dca662ff0",
+  "get_files7.py": "1cdf7e82983b5a869717a201b303205806eae813feda8139bdd8175c226cd7df"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "priors": {
+  "S1_sd_L7P_ge_10": 0.55,
+  "S2_all_sweep_fire": 0.8,
+  "S3_L7P_above_bm12_p95_ge_090": 0.7,
+  "S4_avg_sd_lt_half": 0.7,
+  "S5_primary_relabel_shift_gt_sd": 0.35,
+  "S6_kmeans_relabel_shift_lt_sd": 0.8,
+  "S7_anchors_reproduce": 0.75
+ },
+ "outcomes": {
+  "S1_sd_L7P_ge_10": true,
+  "S2_all_sweep_fire": true,
+  "S3_L7P_above_bm12_p95_ge_090": true,
+  "S4_avg_sd_lt_half": true,
+  "S5_primary_relabel_shift_gt_sd": false,
+  "S6_kmeans_relabel_shift_lt_sd": true,
+  "S7_anchors_reproduce": true
+ },
+ "n_graded": 7,
+ "brier": 0.0925
+}

@@ -1,0 +1,26 @@
+{
+ "stage": "SEED-1 (European starling, shuffle-seed spread of the MI-decay verdict)",
+ "graded": "2026-12-15",
+ "graded_by": "AI agents working in MV2's name (MV2, Munim, Inc.); no human expert has checked it",
+ "source": "results/seed1/seed1_results.json (SEED-1b run on MV2's Inspiron, code at commit 38363ce)",
+ "rules": "stage-seed1-starling/seed1.py grade(); pooled sd = sqrt((sd1^2 + sd2^2) / 2)",
+ "checks": {
+  "S1_sd_L7P_ge_10": {"prior": 0.55, "value": 14.67314403421488, "outcome": true},
+  "S2_all_sweep_fire": {"prior": 0.80, "fires": {"L7P": 40, "L7K": 40, "LRP": 40, "LRK": 40}, "of": 160, "outcome": true},
+  "S3_L7P_above_bm12_p95_ge_090": {"prior": 0.70, "threshold": 154.0308022128179, "frac_above": 1.0, "outcome": true},
+  "S4_avg_sd_lt_half": {"prior": 0.70, "avg_sd": 5.047846915442698, "half_single_sd": 7.33657201710744, "outcome": true},
+  "S5_primary_relabel_shift_gt_sd": {"prior": 0.35, "median_shift": 5.31632277, "pooled_sd": 13.4362, "outcome": false},
+  "S6_kmeans_relabel_shift_lt_sd": {"prior": 0.80, "median_shift": 4.56470915, "pooled_sd": 15.8215, "outcome": true},
+  "S7_anchors_reproduce": {"prior": 0.75, "anchors": {"A_stage7": [198.23161276299516, 198.23], "A_stage7b2": [174.3737812580581, 174.3737812580581], "A_relabel": [197.92157409194408, 197.92157409194408]}, "outcome": true}
+ },
+ "squared_errors": [0.2025, 0.04, 0.09, 0.09, 0.1225, 0.04, 0.0625],
+ "brier": 0.0925,
+ "agrees_with_job_grade": true,
+ "derived": {
+  "L7P_draws_below_stage7b2_gap_174.37": 5,
+  "L7P_draws_above_bm12_copy_max_173.20": 35,
+  "L7P_draws_above_stage7_gap_198.23": 11,
+  "averaged_minus_single_mean_L7P": 34.60986082,
+  "kmeans_minus_primary_median": {"stage7_labels": 24.51056581, "relabelled": 23.75895218}
+ }
+}
